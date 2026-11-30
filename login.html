@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | VivahaSangam</title>
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Login CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <main class="vs-login-page">
+
+        <!-- TOP MODE CONTROLS -->
+        <div class="vs-login-topbar">
+
+            <div class="vs-login-mode-controls">
+
+                <!-- DARK MODE -->
+                <button type="button"
+                        class="vs-login-mode-btn"
+                        id="vsDarkModeToggle"
+                        aria-label="Toggle dark mode"
+                        title="Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                
+<button type="button"
+        class="vs-login-mode-btn"
+        id="vsLoginRtlToggle"
+        aria-label="Toggle RTL mode"
+        title="RTL Mode">
+    <i class="fas fa-right-left"></i>
+</button>
+
+
+            </div>
+
+        </div>
+
+
+        <!-- LOGIN CONTENT -->
+        <section class="vs-login-content">
+
+            <div class="vs-login-card">
+
+                <!-- LOGO -->
+                <div class="vs-login-logo">
+                    <a href="index.html">
+                        <img src="images/logo.png"
+                             alt="VivahaSangam Logo">
+                    </a>
+                </div>
+
+
+                <!-- HEADING -->
+                <div class="vs-login-heading">
+                    <h1>Welcome Back!</h1>
+                    <p>Sign in to continue your journey towards forever.</p>
+                </div>
+
+
+                <!-- LOGIN FORM -->
+                <form class="vs-login-form" action="#" method="POST">
+
+                    <!-- EMAIL -->
+                    <div class="vs-login-field">
+                        <label for="loginEmail">Email Address</label>
+
+                        <div class="vs-login-input-wrap">
+                            <i class="far fa-envelope"></i>
+
+                            <input type="email"
+                                   id="loginEmail"
+                                   name="email"
+                                   placeholder="Enter your email address"
+                                   required>
+                        </div>
+                    </div>
+
+
+                    <!-- PASSWORD -->
+                    <div class="vs-login-field">
+                        <label for="loginPassword">Password</label>
+
+                        <div class="vs-login-input-wrap">
+                            <i class="fas fa-lock"></i>
+
+                            <input type="password"
+                                   id="loginPassword"
+                                   name="password"
+                                   placeholder="Enter your password"
+                                   required>
+
+                            <button type="button"
+                                    class="vs-password-toggle"
+                                    aria-label="Show password"
+                                    data-password-target="loginPassword">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+
+                    <!-- REMEMBER ME & FORGOT PASSWORD -->
+                    <div class="vs-login-options">
+
+                        <label class="vs-remember-label">
+                            <input type="checkbox" name="remember">
+                            <span>Remember Me</span>
+                        </label>
+
+                        <a href="forgot-password.html" class="vs-forgot-link">
+                            Forgot Password?
+                        </a>
+
+                    </div>
+
+
+                    <!-- LOGIN BUTTON -->
+                    <button type="submit" class="vs-login-submit">
+                        Login to Your Account
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                </form>
+
+
+                <!-- DIVIDER -->
+                <div class="vs-login-divider">
+                    <span></span>
+                    <p>OR CONTINUE WITH</p>
+                    <span></span>
+                </div>
+
+
+                <!-- SOCIAL LOGIN -->
+                <div class="vs-login-social">
+
+                    <!-- FACEBOOK -->
+                    <a href="#" class="vs-social-btn vs-social-facebook"
+                       aria-label="Continue with Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </a>
+
+                    <!-- APPLE -->
+                    <a href="#" class="vs-social-btn vs-social-apple"
+                       aria-label="Continue with Apple">
+                        <i class="fa-brands fa-apple"></i>
+                        <span>Apple</span>
+                    </a>
+
+                    <!-- GOOGLE -->
+                    <a href="#" class="vs-social-btn vs-social-google"
+                       aria-label="Continue with Google">
+                        <i class="fa-brands fa-google"></i>
+                        <span>Google</span>
+                    </a>
+
+                </div>
+
+
+                <!-- REGISTER LINK -->
+                <div class="vs-login-register">
+                    <p>
+                        Don't have an account?
+                        <a href="register.html">Create an Account</a>
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Login JavaScript -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

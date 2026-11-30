@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | VivahaSangam</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Register CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<div class="vs-register-page">
+
+    <!-- TOP CONTROLS -->
+    <div class="vs-register-topbar">
+
+        <div class="vs-register-mode-controls">
+
+            <button type="button"
+                    class="vs-register-mode-btn"
+                    id="vsRegisterDarkToggle"
+                    aria-label="Toggle dark mode"
+                    title="Dark Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+
+            <button type="button"
+                    class="vs-register-mode-btn"
+                    id="vsRegisterRtlToggle"
+                    aria-label="Toggle RTL mode"
+                    title="RTL Mode">
+                <i class="fas fa-right-left"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- REGISTER CARD -->
+    <main class="vs-register-main">
+
+        <div class="vs-register-card">
+
+            <!-- LOGO -->
+            <div class="vs-register-logo">
+                <a href="index.html">
+                    <img src="images/logo.png"
+                         alt="VivahaSangam Logo">
+                </a>
+            </div>
+
+
+            <!-- HEADING -->
+            <div class="vs-register-heading">
+
+                <span class="vs-register-subtitle">
+                    BEGIN YOUR JOURNEY
+                </span>
+
+                <h1>Create Your Account</h1>
+
+                <p>
+                    Join VivahaSangam and take the first step
+                    towards finding your perfect life partner.
+                </p>
+
+            </div>
+
+
+            <!-- REGISTER FORM -->
+            <form class="vs-register-form" id="vsRegisterForm">
+
+                <!-- FULL NAME -->
+                <div class="vs-register-field">
+
+                    <label for="registerName">
+                        Full Name
+                    </label>
+
+                    <div class="vs-register-input-wrap">
+                        <i class="far fa-user"></i>
+
+                        <input type="text"
+                               id="registerName"
+                               name="fullName"
+                               placeholder="Enter your full name"
+                               required>
+                    </div>
+
+                </div>
+
+
+                <!-- EMAIL -->
+                <div class="vs-register-field">
+
+                    <label for="registerEmail">
+                        Email Address
+                    </label>
+
+                    <div class="vs-register-input-wrap">
+                        <i class="far fa-envelope"></i>
+
+                        <input type="email"
+                               id="registerEmail"
+                               name="email"
+                               placeholder="Enter your email address"
+                               required>
+                    </div>
+
+                </div>
+
+
+                <!-- PHONE -->
+                <div class="vs-register-field">
+
+                    <label for="registerPhone">
+                        Phone Number
+                    </label>
+
+                    <div class="vs-register-input-wrap">
+                        <i class="fas fa-phone"></i>
+
+                        <input type="tel"
+                               id="registerPhone"
+                               name="phone"
+                               placeholder="Enter your phone number"
+                               required>
+                    </div>
+
+                </div>
+
+
+                <!-- PASSWORD -->
+                <div class="vs-register-field">
+
+                    <label for="registerPassword">
+                        Password
+                    </label>
+
+                    <div class="vs-register-input-wrap">
+                        <i class="fas fa-lock"></i>
+
+                        <input type="password"
+                               id="registerPassword"
+                               name="password"
+                               placeholder="Create a password"
+                               required>
+
+                        <button type="button"
+                                class="vs-register-password-toggle"
+                                data-password-target="registerPassword"
+                                aria-label="Show password">
+                            <i class="far fa-eye"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- CONFIRM PASSWORD -->
+                <div class="vs-register-field">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <div class="vs-register-input-wrap">
+                        <i class="fas fa-lock"></i>
+
+                        <input type="password"
+                               id="confirmPassword"
+                               name="confirmPassword"
+                               placeholder="Re-enter your password"
+                               required>
+
+                        <button type="button"
+                                class="vs-register-password-toggle"
+                                data-password-target="confirmPassword"
+                                aria-label="Show password">
+                            <i class="far fa-eye"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- TERMS -->
+                <div class="vs-register-terms">
+
+                    <label class="vs-register-checkbox">
+
+                        <input type="checkbox"
+                               id="registerTerms"
+                               required>
+
+                        <span class="vs-register-checkmark"></span>
+
+                        <span>
+                            I agree to the
+                            <a href="terms.html">Terms & Conditions</a>
+                            and
+                            <a href="privacy.html">Privacy Policy</a>.
+                        </span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- SUBMIT BUTTON -->
+                <button type="submit"
+                        class="vs-register-submit-btn">
+
+                    Create Account
+
+                    <i class="fas fa-arrow-right"></i>
+
+                </button>
+
+            </form>
+
+
+            <!-- DIVIDER -->
+            <div class="vs-register-divider">
+                <span></span>
+                <p>OR REGISTER WITH</p>
+                <span></span>
+            </div>
+
+
+            <!-- SOCIAL REGISTER -->
+            <div class="vs-register-social">
+
+                <a href="#"
+                   class="vs-register-social-btn vs-register-facebook"
+                   aria-label="Register with Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <span>Facebook</span>
+                </a>
+
+                <a href="#"
+                   class="vs-register-social-btn vs-register-apple"
+                   aria-label="Register with Apple">
+                    <i class="fa-brands fa-apple"></i>
+                    <span>Apple</span>
+                </a>
+
+                <a href="#"
+                   class="vs-register-social-btn vs-register-google"
+                   aria-label="Register with Google">
+                    <i class="fa-brands fa-google"></i>
+                    <span>Google</span>
+                </a>
+
+            </div>
+
+
+            <!-- LOGIN LINK -->
+            <div class="vs-register-login-link">
+
+                <p>
+                    Already have an account?
+
+                    <a href="login.html">
+                        Login
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Register JS -->
+<script src="js/main.js"></script>
+
+</body>
+</html>

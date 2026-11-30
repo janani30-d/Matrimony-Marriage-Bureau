@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Member Dashboard | VivahaSangam</title>
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/res-dashboard.css">
+
+</head>
+
+<body>
+
+<div class="vs-dashboard-wrapper">
+
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
+
+    <aside class="vs-dashboard-sidebar" id="vsDashboardSidebar">
+
+        <!-- LOGO -->
+        <div class="vs-sidebar-logo">
+
+            <a href="index.html">
+                <img src="images/logo.png"
+                     alt="VivahaSangam Logo">
+            </a>
+
+        </div>
+
+
+        <!-- SIDEBAR NAVIGATION -->
+        <nav class="vs-sidebar-navigation">
+
+            <span class="vs-sidebar-menu-label">
+                MAIN MENU
+            </span>
+
+            <ul class="vs-sidebar-menu">
+
+                <!-- DASHBOARD -->
+                <li>
+                    <a href="dashboard.html">
+                        <i class="fas fa-border-all"></i>
+                        <span>Dashboard Overview</span>
+                    </a>
+                </li>
+
+                <!-- PROFILE -->
+                <li>
+                    <a href="my-profile.html">
+                        <i class="far fa-user"></i>
+                        <span>My Profile</span>
+                    </a>
+                </li>
+
+                <!-- BROWSE MATCHES -->
+                <li>
+                    <a href="browse-matches.html">
+                        <i class="fas fa-magnifying-glass"></i>
+                        <span>Browse Matches</span>
+                    </a>
+                </li>
+
+                <!-- INTERESTS -->
+                <li>
+                    <a href="interests.html">
+                        <i class="far fa-heart"></i>
+                        <span>Interests & Requests</span>
+                    </a>
+                </li>
+
+                <!-- SUBSCRIPTION -->
+                <li class="active">
+                    <a href="subscription.html">
+                        <i class="fas fa-crown"></i>
+                        <span>Subscription Plan</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+
+        <!-- SIDEBAR LOGOUT -->
+        <div class="vs-sidebar-bottom">
+
+            <button type="button"
+                    class="vs-sidebar-logout"
+                    id="vsLogoutButton">
+
+                <i class="fas fa-arrow-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- SIDEBAR OVERLAY -->
+    <div class="vs-sidebar-overlay"
+         id="vsSidebarOverlay"></div>
+<!-- =====================================
+         MAIN DASHBOARD AREA
+    ====================================== -->
+
+    <div class="vs-dashboard-main">
+
+
+        <!-- =====================================
+             FIXED HEADER
+        ====================================== -->
+
+        <header class="vs-dashboard-header">
+
+
+            <!-- HEADER LEFT -->
+            <div class="vs-header-left">
+
+                <!-- SIDEBAR TOGGLE -->
+                <button type="button"
+                        class="vs-sidebar-toggle"
+                        id="vsSidebarToggle"
+                        aria-label="Toggle sidebar">
+
+                    <i class="fas fa-bars"></i>
+
+                </button>
+
+
+                <!-- PAGE TITLE -->
+                <div class="vs-header-page-title">
+
+                    <h1>Dashboard Overview</h1>
+
+                    <p>
+                        Welcome back! Here's your matrimonial journey.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- HEADER RIGHT -->
+            <div class="vs-header-right">
+
+
+                <!-- NOTIFICATION -->
+                <div class="vs-header-notification">
+
+                    <button type="button"
+                            class="vs-header-icon-btn"
+                            id="vsNotificationButton"
+                            aria-label="Notifications">
+
+                        <i class="far fa-bell"></i>
+
+                        <span class="vs-notification-badge">3</span>
+
+                    </button>
+
+
+                    <!-- NOTIFICATION DROPDOWN -->
+                    <div class="vs-notification-dropdown"
+                         id="vsNotificationDropdown">
+
+                        <div class="vs-notification-dropdown-header">
+
+                            <h3>Notifications</h3>
+
+                            <span>3 New</span>
+
+                        </div>
+
+
+                        <div class="vs-notification-list">
+
+                            <a href="interests.html"
+                               class="vs-notification-item">
+
+                                <span class="vs-notification-item-icon interest">
+                                    <i class="fas fa-heart"></i>
+                                </span>
+
+                                <div>
+                                    <h4>New Interest Received</h4>
+                                    <p>Someone has shown interest in your profile.</p>
+                                    <small>10 minutes ago</small>
+                                </div>
+
+                            </a>
+
+
+                            <a href="browse-matches.html"
+                               class="vs-notification-item">
+
+                                <span class="vs-notification-item-icon match">
+                                    <i class="fas fa-user-check"></i>
+                                </span>
+
+                                <div>
+                                    <h4>New Match Found</h4>
+                                    <p>A new profile matches your preferences.</p>
+                                    <small>2 hours ago</small>
+                                </div>
+
+                            </a>
+
+
+                            <a href="subscription.html"
+                               class="vs-notification-item">
+
+                                <span class="vs-notification-item-icon subscription">
+                                    <i class="fas fa-crown"></i>
+                                </span>
+
+                                <div>
+                                    <h4>Subscription Reminder</h4>
+                                    <p>Check your current membership details.</p>
+                                    <small>Yesterday</small>
+                                </div>
+
+                            </a>
+
+                        </div>
+
+
+                        <a href="notifications.html"
+                           class="vs-notification-view-all">
+                            View All Notifications
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DARK MODE -->
+                <button type="button"
+                        class="vs-header-icon-btn"
+                        id="vsDashboardThemeToggle"
+                        aria-label="Toggle dark mode"
+                        title="Dark Mode">
+
+                    <i class="fas fa-moon"></i>
+
+                </button>
+
+
+
+                <!-- RTL -->
+                <button type="button"
+                        class="vs-header-icon-btn"
+                        id="vsDashboardRtlToggle"
+                        aria-label="Toggle RTL mode"
+                        title="RTL Mode">
+
+                    <i class="fas fa-right-left"></i>
+
+                </button>
+
+
+
+                <!-- HEADER DIVIDER -->
+                <span class="vs-header-divider"></span>
+
+
+
+                <!-- MEMBER PROFILE -->
+                <div class="vs-header-member-profile">
+
+                    <button type="button"
+                            class="vs-member-profile-button"
+                            id="vsMemberProfileButton">
+
+                        <img src="images/member-profile.jpg"
+                             alt="Priya Sharma"
+                             class="vs-member-avatar">
+
+
+                        <div class="vs-member-details">
+
+                            <h4>Priya Sharma</h4>
+
+                            <span>
+                                <i class="fas fa-crown"></i>
+                                Premium Member
+                            </span>
+
+                        </div>
+
+
+                        <i class="fas fa-chevron-down vs-member-dropdown-icon"></i>
+
+                    </button>
+
+
+                    <!-- PROFILE DROPDOWN -->
+                    <div class="vs-member-dropdown"
+                         id="vsMemberDropdown">
+
+                        <div class="vs-member-dropdown-info">
+
+                            <img src="images/member-profile.jpg"
+                                 alt="Priya Sharma">
+
+                            <div>
+                                <h4>Priya Sharma</h4>
+                                <span>Premium Member</span>
+                            </div>
+
+                        </div>
+
+
+                        <a href="my-profile.html">
+                            <i class="far fa-user"></i>
+                            My Profile
+                        </a>
+
+                        <a href="subscription.html">
+                            <i class="fas fa-crown"></i>
+                            My Subscription
+                        </a>
+
+                        <a href="settings.html">
+                            <i class="fas fa-gear"></i>
+                            Account Settings
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+<main class="vs-dashboard-content">
+
+
+
+    <div class="vs-dashboard-content vs-subscription-content">
+
+        <!-- PAGE INTRO -->
+        <section class="vs-subscription-intro">
+
+            <div class="vs-subscription-breadcrumb">
+                <span>Dashboard</span>
+                <i class="fas fa-chevron-right"></i>
+                <strong>Subscription Plan</strong>
+            </div>
+
+            <div class="vs-subscription-heading">
+                <div class="vs-subscription-title-icon">
+                    <i class="fas fa-crown"></i>
+                </div>
+
+                <div>
+                    <h1>Subscription Plan</h1>
+                    <p>Choose a membership plan and unlock more matrimonial benefits.</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- CURRENT SUBSCRIPTION + PLAN USAGE -->
+        <section class="vs-subscription-overview">
+
+            <!-- CURRENT PLAN CARD -->
+            <div class="vs-current-plan-card">
+
+                <div class="vs-current-plan-main">
+
+                    <div class="vs-current-plan-badge">
+                        <div class="vs-crown-circle">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <div class="vs-crown-decoration">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                    </div>
+
+                    <div class="vs-current-plan-info">
+
+                        <span class="vs-current-plan-label">
+                            Your Current Subscription
+                        </span>
+
+                        <h2>Gold Membership</h2>
+
+                        <span class="vs-plan-active-status">
+                            <i class="fas fa-check-circle"></i>
+                            Active
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PLAN DETAILS -->
+                <div class="vs-current-plan-details">
+
+                    <div class="vs-plan-detail-item">
+                        <i class="far fa-calendar-alt"></i>
+                        <div>
+                            <span>Valid From</span>
+                            <strong>01 Oct 2026</strong>
+                        </div>
+                    </div>
+
+                    <div class="vs-plan-detail-item">
+                        <i class="far fa-calendar-check"></i>
+                        <div>
+                            <span>Valid Till</span>
+                            <strong>31 Mar 2027</strong>
+                        </div>
+                    </div>
+
+                    <div class="vs-plan-detail-item">
+                        <i class="far fa-hourglass-half"></i>
+                        <div>
+                            <span>Days Remaining</span>
+                            <strong>122 Days</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- PLAN ACTIONS -->
+                <div class="vs-current-plan-actions">
+
+                    <button class="vs-manage-plan-btn" id="vsManagePlanBtn">
+                        <i class="fas fa-cog"></i>
+                        Manage Subscription
+                    </button>
+
+                    <button class="vs-upgrade-plan-btn" id="vsUpgradePlanBtn">
+                        <i class="fas fa-arrow-up"></i>
+                        Upgrade Plan
+                    </button>
+
+                </div>
+
+
+                <!-- AUTO RENEWAL -->
+                <div class="vs-auto-renewal">
+
+                    <span>Auto Renewal: <strong id="vsAutoRenewalStatus">On</strong></span>
+
+                    <label class="vs-renewal-switch">
+                        <input type="checkbox" id="vsAutoRenewalToggle" checked>
+                        <span class="vs-renewal-slider"></span>
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- PLAN USAGE CARD -->
+            <div class="vs-plan-usage-card">
+
+                <div class="vs-usage-heading">
+                    <div class="vs-usage-heading-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Plan Usage</h3>
+                </div>
+
+
+                <!-- CONTACT VIEWS -->
+                <div class="vs-usage-item">
+
+                    <div class="vs-usage-item-top">
+                        <div class="vs-usage-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+
+                        <div class="vs-usage-information">
+                            <div class="vs-usage-label">
+                                <span>Contact Views</span>
+                                <strong>32 / 75</strong>
+                            </div>
+
+                            <div class="vs-usage-progress">
+                                <span style="width: 43%;"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- INTERESTS -->
+                <div class="vs-usage-item">
+
+                    <div class="vs-usage-item-top">
+                        <div class="vs-usage-icon">
+                            <i class="fas fa-paper-plane"></i>
+                        </div>
+
+                        <div class="vs-usage-information">
+                            <div class="vs-usage-label">
+                                <span>Interests Sent</span>
+                                <strong>Unlimited</strong>
+                            </div>
+
+                            <div class="vs-usage-progress vs-unlimited-progress">
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- PROFILE VISIBILITY -->
+                <div class="vs-usage-item vs-visibility-usage">
+
+                    <div class="vs-usage-item-top">
+                        <div class="vs-usage-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+
+                        <div class="vs-usage-information">
+                            <div class="vs-usage-label">
+                                <span>Profile Visibility</span>
+                                <strong class="vs-visibility-active">
+                                    Active
+                                    <i class="fas fa-check-circle"></i>
+                                </strong>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEMBERSHIP PLANS -->
+        <section class="vs-membership-section">
+
+            <div class="vs-section-heading">
+
+                <div class="vs-section-title">
+                    <i class="fas fa-layer-group"></i>
+                    <h2>Choose a Membership Plan</h2>
+                </div>
+
+                <p>Select a plan that suits your needs</p>
+
+            </div>
+
+
+            <div class="vs-membership-grid">
+
+
+                <!-- SILVER PLAN -->
+                <div class="vs-membership-card">
+
+                    <div class="vs-membership-plan-heading">
+                        <i class="fas fa-crown vs-silver-crown"></i>
+                        <h3>Silver</h3>
+                    </div>
+
+                    <div class="vs-membership-price">
+                        <span class="vs-price-currency">₹</span>999
+                    </div>
+
+                    <span class="vs-membership-duration">3 Months</span>
+
+                    <div class="vs-membership-divider"></div>
+
+                    <ul class="vs-membership-features">
+
+                        <li>
+                            <i class="fas fa-check"></i>
+                            25 Contact Views
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check"></i>
+                            10 Interests
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Basic Support
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Profile Visibility
+                        </li>
+
+                    </ul>
+
+                    <button class="vs-choose-plan-btn vs-silver-btn"
+                            data-plan="Silver"
+                            data-price="999"
+                            data-duration="3 Months">
+                        Choose Silver
+                    </button>
+
+                </div>
+
+
+                <!-- GOLD PLAN -->
+                <div class="vs-membership-card vs-popular-plan">
+
+                    <span class="vs-popular-badge">Most Popular</span>
+
+                    <div class="vs-membership-plan-heading">
+                        <i class="fas fa-crown vs-gold-crown"></i>
+                        <h3>Gold</h3>
+                    </div>
+
+                    <div class="vs-membership-price">
+                        <span class="vs-price-currency">₹</span>1,999
+                    </div>
+
+                    <span class="vs-membership-duration">6 Months</span>
+
+                    <div class="vs-membership-divider"></div>
+
+                    <ul class="vs-membership-features">
+
+                        <li>
+                            <i class="fas fa-check"></i>
+                            75 Contact Views
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Unlimited Interests
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Priority Support
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Profile Highlight
+                        </li>
+
+                    </ul>
+
+                    <button class="vs-choose-plan-btn vs-gold-btn"
+                            data-plan="Gold"
+                            data-price="1999"
+                            data-duration="6 Months">
+                        Choose Gold
+                    </button>
+
+                </div>
+
+
+                <!-- PLATINUM PLAN -->
+                <div class="vs-membership-card">
+
+                    <div class="vs-membership-plan-heading">
+                        <i class="fas fa-crown vs-platinum-crown"></i>
+                        <h3>Platinum</h3>
+                    </div>
+
+                    <div class="vs-membership-price">
+                        <span class="vs-price-currency">₹</span>3,499
+                    </div>
+
+                    <span class="vs-membership-duration">12 Months</span>
+
+                    <div class="vs-membership-divider"></div>
+
+                    <ul class="vs-membership-features">
+
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Unlimited Contact Views
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Unlimited Interests
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Premium Support
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Featured Profile
+                        </li>
+
+                    </ul>
+
+                    <button class="vs-choose-plan-btn vs-platinum-btn"
+                            data-plan="Platinum"
+                            data-price="3499"
+                            data-duration="12 Months">
+                        Choose Platinum
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM SUBSCRIPTION AREA -->
+        <section class="vs-subscription-bottom">
+
+
+            <!-- PAYMENT HISTORY -->
+            <div class="vs-payment-history-card">
+
+                <div class="vs-section-heading">
+
+                    <div class="vs-section-title">
+                        <i class="far fa-file-alt"></i>
+                        <h2>Payment History</h2>
+                    </div>
+
+                    <button class="vs-view-transactions-btn" id="vsViewTransactionsBtn">
+                        View All Transactions
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+
+                <div class="vs-payment-table-wrapper">
+
+                    <table class="vs-payment-table">
+
+                        <thead>
+                            <tr>
+                                <th>Transaction ID</th>
+                                <th>Plan Name</th>
+                                <th>Period</th>
+                                <th>Payment Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Invoice</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>VS-PAY-784512</td>
+                                <td>Gold Membership</td>
+                                <td>6 Months</td>
+                                <td>01 Oct 2026</td>
+                                <td>₹1,999</td>
+                                <td>
+                                    <span class="vs-payment-success">
+                                        <i class="fas fa-check-circle"></i>
+                                        Successful
+                                    </span>
+                                </td>
+                                <td>
+                                    <button class="vs-download-invoice"
+                                            data-transaction="VS-PAY-784512">
+                                        <i class="fas fa-download"></i>
+                                        Download
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>VS-PAY-551796</td>
+                                <td>Silver Membership</td>
+                                <td>3 Months</td>
+                                <td>12 Jul 2026</td>
+                                <td>₹999</td>
+                                <td>
+                                    <span class="vs-payment-success">
+                                        <i class="fas fa-check-circle"></i>
+                                        Successful
+                                    </span>
+                                </td>
+                                <td>
+                                    <button class="vs-download-invoice"
+                                            data-transaction="VS-PAY-551796">
+                                        <i class="fas fa-download"></i>
+                                        Download
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>VS-PAY-335402</td>
+                                <td>Silver Membership</td>
+                                <td>3 Months</td>
+                                <td>15 Apr 2026</td>
+                                <td>₹999</td>
+                                <td>
+                                    <span class="vs-payment-success">
+                                        <i class="fas fa-check-circle"></i>
+                                        Successful
+                                    </span>
+                                </td>
+                                <td>
+                                    <button class="vs-download-invoice"
+                                            data-transaction="VS-PAY-335402">
+                                        <i class="fas fa-download"></i>
+                                        Download
+                                    </button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- WHY GO PREMIUM -->
+            <div class="vs-premium-benefits-card">
+
+                <div class="vs-premium-heading">
+                    <i class="far fa-gem"></i>
+                    <h3>Why Go Premium?</h3>
+                </div>
+
+
+                <div class="vs-premium-benefit-item">
+
+                    <div class="vs-premium-benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+
+                    <div>
+                        <h4>Get More Suitable Matches</h4>
+                        <p>Access complete profiles and contact details.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="vs-premium-benefit-item">
+
+                    <div class="vs-premium-benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+
+                    <div>
+                        <h4>Higher Response Rate</h4>
+                        <p>Connect with genuine and active members.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="vs-premium-benefit-item">
+
+                    <div class="vs-premium-benefit-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+
+                    <div>
+                        <h4>Stand Out</h4>
+                        <p>Highlight your profile and get more visibility.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="vs-premium-benefit-item">
+
+                    <div class="vs-premium-benefit-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+
+                    <div>
+                        <h4>Dedicated Support</h4>
+                        <p>Get priority assistance whenever you need.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SUPPORT CARD -->
+            <div class="vs-subscription-support-card">
+
+                <div class="vs-support-card-content">
+
+                    <div class="vs-support-heading">
+                        <i class="fas fa-headset"></i>
+                        <h3>Need Help with Your Plan?</h3>
+                    </div>
+
+                    <p>
+                        Our support team will help you with upgrades,
+                        renewals and any plan-related queries.
+                    </p>
+
+                    <button class="vs-contact-support-btn" id="vsContactSupportBtn">
+                        <i class="far fa-envelope"></i>
+                        Contact Support
+                    </button>
+
+                </div>
+
+                <div class="vs-support-decoration">
+                    <i class="fas fa-headset"></i>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PLAN CONFIRMATION MODAL -->
+        <div class="vs-subscription-modal" id="vsPlanConfirmModal">
+
+            <div class="vs-subscription-modal-overlay"></div>
+
+            <div class="vs-subscription-modal-box">
+
+                <button class="vs-subscription-modal-close"
+                        id="vsPlanModalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+
+                <div class="vs-modal-crown-icon">
+                    <i class="fas fa-crown"></i>
+                </div>
+
+                <h3>Confirm Your Membership</h3>
+
+                <p>Review your selected membership plan before continuing.</p>
+
+                <div class="vs-selected-plan-summary">
+
+                    <div>
+                        <span>Selected Plan</span>
+                        <strong id="vsSelectedPlanName">Gold Membership</strong>
+                    </div>
+
+                    <div>
+                        <span>Duration</span>
+                        <strong id="vsSelectedPlanDuration">6 Months</strong>
+                    </div>
+
+                    <div class="vs-selected-plan-total">
+                        <span>Total Amount</span>
+                        <strong id="vsSelectedPlanPrice">₹1,999</strong>
+                    </div>
+
+                </div>
+
+                <div class="vs-modal-actions">
+
+                    <button class="vs-modal-cancel-btn" id="vsPlanModalCancel">
+                        Cancel
+                    </button>
+
+                    <button class="vs-modal-confirm-btn" id="vsPlanModalConfirm">
+                        Continue
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+                <p class="vs-modal-demo-note">
+                    Demo interface only. Payment processing is not connected.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- MANAGE SUBSCRIPTION MODAL -->
+        <div class="vs-subscription-modal" id="vsManageSubscriptionModal">
+
+            <div class="vs-subscription-modal-overlay"></div>
+
+            <div class="vs-subscription-modal-box">
+
+                <button class="vs-subscription-modal-close"
+                        id="vsManageModalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+
+                <div class="vs-modal-crown-icon">
+                    <i class="fas fa-cog"></i>
+                </div>
+
+                <h3>Manage Subscription</h3>
+
+                <p>Review your current membership and renewal settings.</p>
+
+                <div class="vs-manage-plan-details">
+
+                    <div>
+                        <span>Current Plan</span>
+                        <strong>Gold Membership</strong>
+                    </div>
+
+                    <div>
+                        <span>Expiry Date</span>
+                        <strong>31 Mar 2027</strong>
+                    </div>
+
+                    <div>
+                        <span>Auto Renewal</span>
+                        <strong id="vsManageRenewalStatus">Enabled</strong>
+                    </div>
+
+                </div>
+
+                <button class="vs-manage-modal-done" id="vsManageModalDone">
+                    Done
+                </button>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+</main>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================
+     LOGOUT CONFIRMATION POPUP
+====================================== -->
+
+<div class="vs-logout-modal" id="vsLogoutModal">
+
+    <div class="vs-logout-modal-overlay"
+         id="vsLogoutModalOverlay"></div>
+
+
+    <div class="vs-logout-modal-card">
+
+        <div class="vs-logout-modal-icon">
+            <i class="fas fa-arrow-right-from-bracket"></i>
+        </div>
+
+
+        <h2>Logout Confirmation</h2>
+
+        <p>
+            Are you sure you want to logout from your account?
+        </p>
+
+
+        <div class="vs-logout-modal-actions">
+
+            <button type="button"
+                    class="vs-logout-cancel"
+                    id="vsLogoutCancel">
+
+                No, Stay
+
+            </button>
+
+
+            <button type="button"
+                    class="vs-logout-confirm"
+                    id="vsLogoutConfirm">
+
+                Yes, Logout
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- Dashboard JavaScript -->
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

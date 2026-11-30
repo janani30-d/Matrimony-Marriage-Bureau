@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Member Dashboard | VivahaSangam</title>
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/res-dashboard.css">
+
+</head>
+
+<body>
+
+<div class="vs-dashboard-wrapper">
+
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
+
+    <aside class="vs-dashboard-sidebar" id="vsDashboardSidebar">
+
+        <!-- LOGO -->
+        <div class="vs-sidebar-logo">
+
+            <a href="index.html">
+                <img src="images/logo.png"
+                     alt="VivahaSangam Logo">
+            </a>
+
+        </div>
+
+
+        <!-- SIDEBAR NAVIGATION -->
+        <nav class="vs-sidebar-navigation">
+
+            <span class="vs-sidebar-menu-label">
+                MAIN MENU
+            </span>
+
+            <ul class="vs-sidebar-menu">
+
+                <!-- DASHBOARD -->
+                <li>
+                    <a href="dashboard.html">
+                        <i class="fas fa-border-all"></i>
+                        <span>Dashboard Overview</span>
+                    </a>
+                </li>
+
+                <!-- PROFILE -->
+                <li>
+                    <a href="my-profile.html">
+                        <i class="far fa-user"></i>
+                        <span>My Profile</span>
+                    </a>
+                </li>
+
+                <!-- BROWSE MATCHES -->
+                <li>
+                    <a href="browse-matches.html">
+                        <i class="fas fa-magnifying-glass"></i>
+                        <span>Browse Matches</span>
+                    </a>
+                </li>
+
+                <!-- INTERESTS -->
+                <li class="active">
+                    <a href="interests.html">
+                        <i class="far fa-heart"></i>
+                        <span>Interests & Requests</span>
+                    </a>
+                </li>
+
+                <!-- SUBSCRIPTION -->
+                <li>
+                    <a href="subscription.html">
+                        <i class="fas fa-crown"></i>
+                        <span>Subscription Plan</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+
+        <!-- SIDEBAR LOGOUT -->
+        <div class="vs-sidebar-bottom">
+
+            <button type="button"
+                    class="vs-sidebar-logout"
+                    id="vsLogoutButton">
+
+                <i class="fas fa-arrow-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- SIDEBAR OVERLAY -->
+    <div class="vs-sidebar-overlay"
+         id="vsSidebarOverlay"></div>
+<!-- =====================================
+         MAIN DASHBOARD AREA
+    ====================================== -->
+
+    <div class="vs-dashboard-main">
+
+
+        <!-- =====================================
+             FIXED HEADER
+        ====================================== -->
+
+        <header class="vs-dashboard-header">
+
+
+            <!-- HEADER LEFT -->
+            <div class="vs-header-left">
+
+                <!-- SIDEBAR TOGGLE -->
+                <button type="button"
+                        class="vs-sidebar-toggle"
+                        id="vsSidebarToggle"
+                        aria-label="Toggle sidebar">
+
+                    <i class="fas fa-bars"></i>
+
+                </button>
+
+
+                <!-- PAGE TITLE -->
+                <div class="vs-header-page-title">
+
+                    <h1>Dashboard Overview</h1>
+
+                    <p>
+                        Welcome back! Here's your matrimonial journey.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- HEADER RIGHT -->
+            <div class="vs-header-right">
+
+
+                <!-- NOTIFICATION -->
+                <div class="vs-header-notification">
+
+                    <button type="button"
+                            class="vs-header-icon-btn"
+                            id="vsNotificationButton"
+                            aria-label="Notifications">
+
+                        <i class="far fa-bell"></i>
+
+                        <span class="vs-notification-badge">3</span>
+
+                    </button>
+
+
+                    <!-- NOTIFICATION DROPDOWN -->
+                    <div class="vs-notification-dropdown"
+                         id="vsNotificationDropdown">
+
+                        <div class="vs-notification-dropdown-header">
+
+                            <h3>Notifications</h3>
+
+                            <span>3 New</span>
+
+                        </div>
+
+
+                        <div class="vs-notification-list">
+
+                            <a href="interests.html"
+                               class="vs-notification-item">
+
+                                <span class="vs-notification-item-icon interest">
+                                    <i class="fas fa-heart"></i>
+                                </span>
+
+                                <div>
+                                    <h4>New Interest Received</h4>
+                                    <p>Someone has shown interest in your profile.</p>
+                                    <small>10 minutes ago</small>
+                                </div>
+
+                            </a>
+
+
+                            <a href="browse-matches.html"
+                               class="vs-notification-item">
+
+                                <span class="vs-notification-item-icon match">
+                                    <i class="fas fa-user-check"></i>
+                                </span>
+
+                                <div>
+                                    <h4>New Match Found</h4>
+                                    <p>A new profile matches your preferences.</p>
+                                    <small>2 hours ago</small>
+                                </div>
+
+                            </a>
+
+
+                            <a href="subscription.html"
+                               class="vs-notification-item">
+
+                                <span class="vs-notification-item-icon subscription">
+                                    <i class="fas fa-crown"></i>
+                                </span>
+
+                                <div>
+                                    <h4>Subscription Reminder</h4>
+                                    <p>Check your current membership details.</p>
+                                    <small>Yesterday</small>
+                                </div>
+
+                            </a>
+
+                        </div>
+
+
+                        <a href="notifications.html"
+                           class="vs-notification-view-all">
+                            View All Notifications
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DARK MODE -->
+                <button type="button"
+                        class="vs-header-icon-btn"
+                        id="vsDashboardThemeToggle"
+                        aria-label="Toggle dark mode"
+                        title="Dark Mode">
+
+                    <i class="fas fa-moon"></i>
+
+                </button>
+
+
+
+                <!-- RTL -->
+                <button type="button"
+                        class="vs-header-icon-btn"
+                        id="vsDashboardRtlToggle"
+                        aria-label="Toggle RTL mode"
+                        title="RTL Mode">
+
+                    <i class="fas fa-right-left"></i>
+
+                </button>
+
+
+
+                <!-- HEADER DIVIDER -->
+                <span class="vs-header-divider"></span>
+
+
+
+                <!-- MEMBER PROFILE -->
+                <div class="vs-header-member-profile">
+
+                    <button type="button"
+                            class="vs-member-profile-button"
+                            id="vsMemberProfileButton">
+
+                        <img src="images/member-profile.jpg"
+                             alt="Priya Sharma"
+                             class="vs-member-avatar">
+
+
+                        <div class="vs-member-details">
+
+                            <h4>Priya Sharma</h4>
+
+                            <span>
+                                <i class="fas fa-crown"></i>
+                                Premium Member
+                            </span>
+
+                        </div>
+
+
+                        <i class="fas fa-chevron-down vs-member-dropdown-icon"></i>
+
+                    </button>
+
+
+                    <!-- PROFILE DROPDOWN -->
+                    <div class="vs-member-dropdown"
+                         id="vsMemberDropdown">
+
+                        <div class="vs-member-dropdown-info">
+
+                            <img src="images/member-profile.jpg"
+                                 alt="Priya Sharma">
+
+                            <div>
+                                <h4>Priya Sharma</h4>
+                                <span>Premium Member</span>
+                            </div>
+
+                        </div>
+
+
+                        <a href="my-profile.html">
+                            <i class="far fa-user"></i>
+                            My Profile
+                        </a>
+
+                        <a href="subscription.html">
+                            <i class="fas fa-crown"></i>
+                            My Subscription
+                        </a>
+
+                        <a href="settings.html">
+                            <i class="fas fa-gear"></i>
+                            Account Settings
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+<main class="vs-dashboard-content">
+
+<!-- ==========================================
+     INTERESTS & REQUESTS PAGE
+========================================== -->
+
+<div class="vs-dashboard-content vs-interests-content">
+
+    <!-- PAGE INTRO -->
+    <section class="vs-interests-intro">
+        <div class="vs-interests-intro-text">
+            <span class="vs-interests-eyebrow">YOUR CONNECTIONS</span>
+            <h1>Interests & Requests</h1>
+            <p>Manage your received interests and keep track of the profiles you have contacted.</p>
+        </div>
+
+        <div class="vs-interests-total">
+            <div class="vs-interests-total-icon">
+                <i class="fas fa-heart"></i>
+            </div>
+            <div>
+                <span>Total Interests</span>
+                <h2 id="vsTotalInterests">24</h2>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- INTEREST SUMMARY -->
+    <section class="vs-interest-summary">
+
+        <div class="vs-interest-summary-card">
+            <div class="vs-interest-summary-icon received">
+                <i class="fas fa-inbox"></i>
+            </div>
+            <div>
+                <span>Received Interests</span>
+                <h3 id="vsReceivedCount">12</h3>
+            </div>
+        </div>
+
+        <div class="vs-interest-summary-card">
+            <div class="vs-interest-summary-icon sent">
+                <i class="fas fa-paper-plane"></i>
+            </div>
+            <div>
+                <span>Sent Interests</span>
+                <h3 id="vsSentCount">8</h3>
+            </div>
+        </div>
+
+        <div class="vs-interest-summary-card">
+            <div class="vs-interest-summary-icon accepted">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <div>
+                <span>Accepted</span>
+                <h3 id="vsAcceptedCount">3</h3>
+            </div>
+        </div>
+
+        <div class="vs-interest-summary-card">
+            <div class="vs-interest-summary-icon pending">
+                <i class="fas fa-clock"></i>
+            </div>
+            <div>
+                <span>Pending Requests</span>
+                <h3 id="vsPendingCount">5</h3>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- INTERESTS MAIN SECTION -->
+    <section class="vs-interests-section">
+
+        <!-- SECTION HEADER -->
+        <div class="vs-interests-section-header">
+            <div>
+                <h2>Manage Your Interests</h2>
+                <p>View and manage your matrimonial connections.</p>
+            </div>
+        </div>
+
+
+        <!-- TABS -->
+        <div class="vs-interest-tabs">
+
+            <button class="vs-interest-tab active" data-tab="received">
+                Received Interests
+                <span class="vs-tab-count">12</span>
+            </button>
+
+            <button class="vs-interest-tab" data-tab="sent">
+                Sent Interests
+                <span class="vs-tab-count">8</span>
+            </button>
+
+            <button class="vs-interest-tab" data-tab="accepted">
+                Accepted
+                <span class="vs-tab-count">3</span>
+            </button>
+
+            <button class="vs-interest-tab" data-tab="declined">
+                Declined
+                <span class="vs-tab-count">1</span>
+            </button>
+
+        </div>
+
+
+        <!-- SEARCH AND FILTER -->
+        <div class="vs-interest-toolbar">
+
+            <div class="vs-interest-search">
+                <i class="fas fa-search"></i>
+                <input
+                    type="text"
+                    id="vsInterestSearch"
+                    placeholder="Search by name or profile ID..."
+                >
+                <button type="button" id="vsClearInterestSearch">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="vs-interest-filter">
+                <select id="vsInterestStatusFilter">
+                    <option value="all">All Status</option>
+                    <option value="pending">Pending</option>
+                    <option value="accepted">Accepted</option>
+                    <option value="declined">Declined</option>
+                </select>
+
+                <select id="vsInterestSort">
+                    <option value="newest">Newest First</option>
+                    <option value="oldest">Oldest First</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+            </div>
+
+        </div>
+
+
+        <!-- RECEIVED INTERESTS TAB -->
+        <div class="vs-interest-tab-content active" id="vsReceivedTab">
+
+            <div class="vs-interest-list" id="vsReceivedList">
+
+                <!-- RECEIVED CARD 1 -->
+                <article class="vs-interest-card"
+                    data-name="Arjun Kumar"
+                    data-id="VS1002588"
+                    data-status="pending"
+                    data-date="2026-11-28">
+
+                    <div class="vs-interest-profile">
+                        <div class="vs-interest-photo">
+                            <img src="images/match-1.jpg" alt="Arjun Kumar">
+                        </div>
+
+                        <div class="vs-interest-profile-info">
+                            <div class="vs-interest-name-row">
+                                <h3>Arjun Kumar</h3>
+                                <span class="vs-interest-verified">
+                                    <i class="fas fa-check-circle"></i> Verified
+                                </span>
+                            </div>
+
+                            <span class="vs-interest-profile-id">ID: VS1002588</span>
+
+                            <div class="vs-interest-meta">
+                                <span><i class="fas fa-user"></i> 28 Years</span>
+                                <span><i class="fas fa-map-marker-alt"></i> Chennai</span>
+                                <span><i class="fas fa-briefcase"></i> Software Engineer</span>
+                            </div>
+
+                            <p class="vs-interest-date">
+                                <i class="far fa-calendar-alt"></i>
+                                Received on 28 Nov 2026
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="vs-interest-card-right">
+                        <span class="vs-interest-status pending">
+                            <i class="fas fa-clock"></i> Pending
+                        </span>
+
+                        <div class="vs-interest-actions">
+                            <button class="vs-interest-action-btn accept"
+                                data-action="accept">
+                                <i class="fas fa-check"></i> Accept
+                            </button>
+
+                            <button class="vs-interest-action-btn decline"
+                                data-action="decline">
+                                <i class="fas fa-times"></i> Decline
+                            </button>
+
+                            <button class="vs-interest-view-btn" data-action="view">
+                                View Profile
+                            </button>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <!-- RECEIVED CARD 2 -->
+                <article class="vs-interest-card"
+                    data-name="Rahul Sharma"
+                    data-id="VS1002594"
+                    data-status="pending"
+                    data-date="2026-11-26">
+
+                    <div class="vs-interest-profile">
+                        <div class="vs-interest-photo">
+                            <img src="images/match-2.jpg" alt="Rahul Sharma">
+                        </div>
+
+                        <div class="vs-interest-profile-info">
+                            <div class="vs-interest-name-row">
+                                <h3>Rahul Sharma</h3>
+                                <span class="vs-interest-verified">
+                                    <i class="fas fa-check-circle"></i> Verified
+                                </span>
+                            </div>
+
+                            <span class="vs-interest-profile-id">ID: VS1002594</span>
+
+                            <div class="vs-interest-meta">
+                                <span><i class="fas fa-user"></i> 29 Years</span>
+                                <span><i class="fas fa-map-marker-alt"></i> Coimbatore</span>
+                                <span><i class="fas fa-briefcase"></i> Business Analyst</span>
+                            </div>
+
+                            <p class="vs-interest-date">
+                                <i class="far fa-calendar-alt"></i>
+                                Received on 26 Nov 2026
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="vs-interest-card-right">
+                        <span class="vs-interest-status pending">
+                            <i class="fas fa-clock"></i> Pending
+                        </span>
+
+                        <div class="vs-interest-actions">
+                            <button class="vs-interest-action-btn accept"
+                                data-action="accept">
+                                <i class="fas fa-check"></i> Accept
+                            </button>
+
+                            <button class="vs-interest-action-btn decline"
+                                data-action="decline">
+                                <i class="fas fa-times"></i> Decline
+                            </button>
+
+                            <button class="vs-interest-view-btn" data-action="view">
+                                View Profile
+                            </button>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <!-- RECEIVED CARD 3 -->
+                <article class="vs-interest-card"
+                    data-name="Karthik Raj"
+                    data-id="VS1002595"
+                    data-status="accepted"
+                    data-date="2026-11-24">
+
+                    <div class="vs-interest-profile">
+                        <div class="vs-interest-photo">
+                            <img src="images/match-3.jpg" alt="Karthik Raj">
+                        </div>
+
+                        <div class="vs-interest-profile-info">
+                            <div class="vs-interest-name-row">
+                                <h3>Karthik Raj</h3>
+                                <span class="vs-interest-verified">
+                                    <i class="fas fa-check-circle"></i> Verified
+                                </span>
+                            </div>
+
+                            <span class="vs-interest-profile-id">ID: VS1002595</span>
+
+                            <div class="vs-interest-meta">
+                                <span><i class="fas fa-user"></i> 27 Years</span>
+                                <span><i class="fas fa-map-marker-alt"></i> Madurai</span>
+                                <span><i class="fas fa-briefcase"></i> Data Scientist</span>
+                            </div>
+
+                            <p class="vs-interest-date">
+                                <i class="far fa-calendar-alt"></i>
+                                Received on 24 Nov 2026
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="vs-interest-card-right">
+                        <span class="vs-interest-status accepted">
+                            <i class="fas fa-check-circle"></i> Accepted
+                        </span>
+
+                        <div class="vs-interest-actions">
+                            <button class="vs-interest-view-btn" data-action="view">
+                                View Profile
+                            </button>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+
+        <!-- SENT INTERESTS TAB -->
+        <div class="vs-interest-tab-content" id="vsSentTab">
+
+            <div class="vs-interest-list" id="vsSentList">
+
+                <article class="vs-interest-card"
+                    data-name="Vignesh S"
+                    data-id="VS1002596"
+                    data-status="pending"
+                    data-date="2026-11-27">
+
+                    <div class="vs-interest-profile">
+                        <div class="vs-interest-photo">
+                            <img src="images/match-4.jpg" alt="Vignesh S">
+                        </div>
+
+                        <div class="vs-interest-profile-info">
+                            <div class="vs-interest-name-row">
+                                <h3>Vignesh S</h3>
+                                <span class="vs-interest-verified">
+                                    <i class="fas fa-check-circle"></i> Verified
+                                </span>
+                            </div>
+
+                            <span class="vs-interest-profile-id">ID: VS1002596</span>
+
+                            <div class="vs-interest-meta">
+                                <span><i class="fas fa-user"></i> 28 Years</span>
+                                <span><i class="fas fa-map-marker-alt"></i> Salem</span>
+                                <span><i class="fas fa-briefcase"></i> UI/UX Designer</span>
+                            </div>
+
+                            <p class="vs-interest-date">
+                                <i class="far fa-calendar-alt"></i>
+                                Sent on 27 Nov 2026
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="vs-interest-card-right">
+                        <span class="vs-interest-status pending">
+                            <i class="fas fa-clock"></i> Awaiting Response
+                        </span>
+
+                        <div class="vs-interest-actions">
+                            <button class="vs-interest-view-btn" data-action="view">
+                                View Profile
+                            </button>
+
+                            <button class="vs-interest-action-btn withdraw"
+                                data-action="withdraw">
+                                <i class="fas fa-undo"></i> Withdraw
+                            </button>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <article class="vs-interest-card"
+                    data-name="Praveen Kumar"
+                    data-id="VS1002597"
+                    data-status="accepted"
+                    data-date="2026-11-22">
+
+                    <div class="vs-interest-profile">
+                        <div class="vs-interest-photo">
+                            <img src="images/match-5.jpg" alt="Praveen Kumar">
+                        </div>
+
+                        <div class="vs-interest-profile-info">
+                            <div class="vs-interest-name-row">
+                                <h3>Praveen Kumar</h3>
+                                <span class="vs-interest-verified">
+                                    <i class="fas fa-check-circle"></i> Verified
+                                </span>
+                            </div>
+
+                            <span class="vs-interest-profile-id">ID: VS1002597</span>
+
+                            <div class="vs-interest-meta">
+                                <span><i class="fas fa-user"></i> 30 Years</span>
+                                <span><i class="fas fa-map-marker-alt"></i> Tiruchirappalli</span>
+                                <span><i class="fas fa-briefcase"></i> IT Consultant</span>
+                            </div>
+
+                            <p class="vs-interest-date">
+                                <i class="far fa-calendar-alt"></i>
+                                Sent on 22 Nov 2026
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="vs-interest-card-right">
+                        <span class="vs-interest-status accepted">
+                            <i class="fas fa-check-circle"></i> Accepted
+                        </span>
+
+                        <div class="vs-interest-actions">
+                            <button class="vs-interest-view-btn" data-action="view">
+                                View Profile
+                            </button>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+
+        <!-- ACCEPTED TAB -->
+        <div class="vs-interest-tab-content" id="vsAcceptedTab">
+            <div class="vs-interest-list" id="vsAcceptedList">
+                <!-- Accepted profiles will be displayed here in Part 4 JS -->
+            </div>
+        </div>
+
+
+        <!-- DECLINED TAB -->
+        <div class="vs-interest-tab-content" id="vsDeclinedTab">
+            <div class="vs-interest-list" id="vsDeclinedList">
+                <!-- Declined profiles will be displayed here in Part 4 JS -->
+            </div>
+        </div>
+
+
+        <!-- EMPTY STATE -->
+        <div class="vs-interest-empty" id="vsInterestEmpty" style="display: none;">
+            <div class="vs-interest-empty-icon">
+                <i class="far fa-heart"></i>
+            </div>
+            <h3>No Interests Found</h3>
+            <p>There are no matching interests in this section right now.</p>
+        </div>
+
+    </section>
+
+
+    <!-- ACTION CONFIRMATION MODAL -->
+    <div class="vs-interest-modal" id="vsInterestConfirmModal">
+        <div class="vs-interest-modal-overlay"></div>
+
+        <div class="vs-interest-modal-box">
+            <button class="vs-interest-modal-close" id="vsInterestModalClose">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="vs-interest-modal-icon">
+                <i class="fas fa-heart"></i>
+            </div>
+
+            <h3 id="vsInterestModalTitle">Confirm Action</h3>
+            <p id="vsInterestModalMessage">
+                Are you sure you want to continue?
+            </p>
+
+            <div class="vs-interest-modal-actions">
+                <button class="vs-interest-modal-cancel" id="vsInterestModalCancel">
+                    Cancel
+                </button>
+
+                <button class="vs-interest-modal-confirm" id="vsInterestModalConfirm">
+                    Confirm
+                </button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</main>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================
+     LOGOUT CONFIRMATION POPUP
+====================================== -->
+
+<div class="vs-logout-modal" id="vsLogoutModal">
+
+    <div class="vs-logout-modal-overlay"
+         id="vsLogoutModalOverlay"></div>
+
+
+    <div class="vs-logout-modal-card">
+
+        <div class="vs-logout-modal-icon">
+            <i class="fas fa-arrow-right-from-bracket"></i>
+        </div>
+
+
+        <h2>Logout Confirmation</h2>
+
+        <p>
+            Are you sure you want to logout from your account?
+        </p>
+
+
+        <div class="vs-logout-modal-actions">
+
+            <button type="button"
+                    class="vs-logout-cancel"
+                    id="vsLogoutCancel">
+
+                No, Stay
+
+            </button>
+
+
+            <button type="button"
+                    class="vs-logout-confirm"
+                    id="vsLogoutConfirm">
+
+                Yes, Logout
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- Dashboard JavaScript -->
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Member Dashboard | VivahaSangam</title>
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/res-dashboard.css">
+
+</head>
+
+<body>
+
+<div class="vs-dashboard-wrapper">
+
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
+
+    <aside class="vs-dashboard-sidebar" id="vsDashboardSidebar">
+
+        <!-- LOGO -->
+        <div class="vs-sidebar-logo">
+
+            <a href="index.html">
+                <img src="images/logo.png"
+                     alt="VivahaSangam Logo">
+            </a>
+
+        </div>
+
+
+        <!-- SIDEBAR NAVIGATION -->
+        <nav class="vs-sidebar-navigation">
+
+            <span class="vs-sidebar-menu-label">
+                MAIN MENU
+            </span>
+
+            <ul class="vs-sidebar-menu">
+
+                <!-- DASHBOARD -->
+                <li>
+                    <a href="dashboard.html">
+                        <i class="fas fa-border-all"></i>
+                        <span>Dashboard Overview</span>
+                    </a>
+                </li>
+
+                <!-- PROFILE -->
+                <li>
+                    <a href="my-profile.html">
+                        <i class="far fa-user"></i>
+                        <span>My Profile</span>
+                    </a>
+                </li>
+
+                <!-- BROWSE MATCHES -->
+                <li class="active">
+                    <a href="browse-matches.html">
+                        <i class="fas fa-magnifying-glass"></i>
+                        <span>Browse Matches</span>
+                    </a>
+                </li>
+
+                <!-- INTERESTS -->
+                <li>
+                    <a href="interests.html">
+                        <i class="far fa-heart"></i>
+                        <span>Interests & Requests</span>
+                    </a>
+                </li>
+
+                <!-- SUBSCRIPTION -->
+                <li>
+                    <a href="subscription.html">
+                        <i class="fas fa-crown"></i>
+                        <span>Subscription Plan</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+
+        <!-- SIDEBAR LOGOUT -->
+        <div class="vs-sidebar-bottom">
+
+            <button type="button"
+                    class="vs-sidebar-logout"
+                    id="vsLogoutButton">
+
+                <i class="fas fa-arrow-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- SIDEBAR OVERLAY -->
+    <div class="vs-sidebar-overlay"
+         id="vsSidebarOverlay"></div>
+<!-- =====================================
+         MAIN DASHBOARD AREA
+    ====================================== -->
+
+    <div class="vs-dashboard-main">
+
+
+        <!-- =====================================
+             FIXED HEADER
+        ====================================== -->
+
+        <header class="vs-dashboard-header">
+
+
+            <!-- HEADER LEFT -->
+            <div class="vs-header-left">
+
+                <!-- SIDEBAR TOGGLE -->
+                <button type="button"
+                        class="vs-sidebar-toggle"
+                        id="vsSidebarToggle"
+                        aria-label="Toggle sidebar">
+
+                    <i class="fas fa-bars"></i>
+
+                </button>
+
+
+                <!-- PAGE TITLE -->
+                <div class="vs-header-page-title">
+
+                    <h1>Dashboard Overview</h1>
+
+                    <p>
+                        Welcome back! Here's your matrimonial journey.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- HEADER RIGHT -->
+            <div class="vs-header-right">
+
+
+                <!-- NOTIFICATION -->
+                <div class="vs-header-notification">
+
+                    <button type="button"
+                            class="vs-header-icon-btn"
+                            id="vsNotificationButton"
+                            aria-label="Notifications">
+
+                        <i class="far fa-bell"></i>
+
+                        <span class="vs-notification-badge">3</span>
+
+                    </button>
+
+
+                    <!-- NOTIFICATION DROPDOWN -->
+                    <div class="vs-notification-dropdown"
+                         id="vsNotificationDropdown">
+
+                        <div class="vs-notification-dropdown-header">
+
+                            <h3>Notifications</h3>
+
+                            <span>3 New</span>
+
+                        </div>
+
+
+                        <div class="vs-notification-list">
+
+                            <a href="interests.html"
+                               class="vs-notification-item">
+
+                                <span class="vs-notification-item-icon interest">
+                                    <i class="fas fa-heart"></i>
+                                </span>
+
+                                <div>
+                                    <h4>New Interest Received</h4>
+                                    <p>Someone has shown interest in your profile.</p>
+                                    <small>10 minutes ago</small>
+                                </div>
+
+                            </a>
+
+
+                            <a href="browse-matches.html"
+                               class="vs-notification-item">
+
+                                <span class="vs-notification-item-icon match">
+                                    <i class="fas fa-user-check"></i>
+                                </span>
+
+                                <div>
+                                    <h4>New Match Found</h4>
+                                    <p>A new profile matches your preferences.</p>
+                                    <small>2 hours ago</small>
+                                </div>
+
+                            </a>
+
+
+                            <a href="subscription.html"
+                               class="vs-notification-item">
+
+                                <span class="vs-notification-item-icon subscription">
+                                    <i class="fas fa-crown"></i>
+                                </span>
+
+                                <div>
+                                    <h4>Subscription Reminder</h4>
+                                    <p>Check your current membership details.</p>
+                                    <small>Yesterday</small>
+                                </div>
+
+                            </a>
+
+                        </div>
+
+
+                        <a href="notifications.html"
+                           class="vs-notification-view-all">
+                            View All Notifications
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DARK MODE -->
+                <button type="button"
+                        class="vs-header-icon-btn"
+                        id="vsDashboardThemeToggle"
+                        aria-label="Toggle dark mode"
+                        title="Dark Mode">
+
+                    <i class="fas fa-moon"></i>
+
+                </button>
+
+
+
+                <!-- RTL -->
+                <button type="button"
+                        class="vs-header-icon-btn"
+                        id="vsDashboardRtlToggle"
+                        aria-label="Toggle RTL mode"
+                        title="RTL Mode">
+
+                    <i class="fas fa-right-left"></i>
+
+                </button>
+
+
+
+                <!-- HEADER DIVIDER -->
+                <span class="vs-header-divider"></span>
+
+
+
+                <!-- MEMBER PROFILE -->
+                <div class="vs-header-member-profile">
+
+                    <button type="button"
+                            class="vs-member-profile-button"
+                            id="vsMemberProfileButton">
+
+                        <img src="images/member-profile.jpg"
+                             alt="Priya Sharma"
+                             class="vs-member-avatar">
+
+
+                        <div class="vs-member-details">
+
+                            <h4>Priya Sharma</h4>
+
+                            <span>
+                                <i class="fas fa-crown"></i>
+                                Premium Member
+                            </span>
+
+                        </div>
+
+
+                        <i class="fas fa-chevron-down vs-member-dropdown-icon"></i>
+
+                    </button>
+
+
+                    <!-- PROFILE DROPDOWN -->
+                    <div class="vs-member-dropdown"
+                         id="vsMemberDropdown">
+
+                        <div class="vs-member-dropdown-info">
+
+                            <img src="images/member-profile.jpg"
+                                 alt="Priya Sharma">
+
+                            <div>
+                                <h4>Priya Sharma</h4>
+                                <span>Premium Member</span>
+                            </div>
+
+                        </div>
+
+
+                        <a href="my-profile.html">
+                            <i class="far fa-user"></i>
+                            My Profile
+                        </a>
+
+                        <a href="subscription.html">
+                            <i class="fas fa-crown"></i>
+                            My Subscription
+                        </a>
+
+                        <a href="settings.html">
+                            <i class="fas fa-gear"></i>
+                            Account Settings
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+<main class="vs-dashboard-content">
+
+<!-- ==========================================
+     VIVAHASANGAM - BROWSE MATCHES PAGE
+     MAIN CONTENT
+========================================== -->
+
+<div class="vs-dashboard-content vs-browse-content">
+
+    <!-- PAGE INTRO -->
+    <section class="vs-browse-intro">
+
+        <div class="vs-browse-intro-text">
+            <span class="vs-profile-eyebrow">FIND YOUR LIFE PARTNER</span>
+            <h2>Browse Matches</h2>
+            <p>Discover compatible profiles that match your preferences.</p>
+        </div>
+
+        <div class="vs-match-count">
+            <i class="fas fa-user-group"></i>
+            <strong>1,248 Matches Found</strong>
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH AND SORT TOOLBAR -->
+    <section class="vs-match-toolbar">
+
+        <div class="vs-match-search">
+            <i class="fas fa-search"></i>
+            <input
+                type="text"
+                id="vsMatchSearch"
+                placeholder="Search by Name or Profile ID (e.g. VS1002587)"
+            >
+            <button type="button" id="vsClearSearch" aria-label="Clear search">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="vs-match-sort">
+            <label for="vsMatchSort">Sort by :</label>
+            <select id="vsMatchSort">
+                <option value="best">Best Matches</option>
+                <option value="recent">Recently Joined</option>
+                <option value="active">Recently Active</option>
+                <option value="age-low">Age: Low to High</option>
+                <option value="age-high">Age: High to Low</option>
+            </select>
+        </div>
+
+        <div class="vs-match-view-toggle">
+            <button type="button"
+                    class="active"
+                    id="vsGridView"
+                    aria-label="Grid view">
+                <i class="fas fa-th-large"></i>
+            </button>
+
+            <button type="button"
+                    id="vsListView"
+                    aria-label="List view">
+                <i class="fas fa-list"></i>
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- MATCHES MAIN AREA -->
+    <section class="vs-browse-main">
+
+        <!-- FILTER SIDEBAR -->
+        <aside class="vs-match-filter-panel">
+
+            <div class="vs-filter-heading">
+                <div>
+                    <i class="fas fa-filter"></i>
+                    <h3>Filter Matches</h3>
+                </div>
+
+                <button type="button" id="vsClearFilters">
+                    Clear All
+                </button>
+            </div>
+
+
+            <!-- AGE FILTER -->
+            <div class="vs-filter-group">
+
+                <label>Age</label>
+
+                <div class="vs-filter-range">
+
+                    <select id="vsAgeMin">
+                        <option value="24">24 Years</option>
+                        <option value="25">25 Years</option>
+                        <option value="26">26 Years</option>
+                        <option value="27">27 Years</option>
+                        <option value="28">28 Years</option>
+                        <option value="29">29 Years</option>
+                    </select>
+
+                    <span>to</span>
+
+                    <select id="vsAgeMax">
+                        <option value="30">30 Years</option>
+                        <option value="31">31 Years</option>
+                        <option value="32" selected>32 Years</option>
+                        <option value="33">33 Years</option>
+                        <option value="34">34 Years</option>
+                        <option value="35">35 Years</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- HEIGHT FILTER -->
+            <div class="vs-filter-group">
+
+                <label>Height</label>
+
+                <div class="vs-filter-range">
+
+                    <select id="vsHeightMin">
+                        <option value="152">5' 0" (152 cm)</option>
+                        <option value="157">5' 2" (157 cm)</option>
+                        <option value="163" selected>5' 4" (163 cm)</option>
+                        <option value="168">5' 6" (168 cm)</option>
+                        <option value="173">5' 8" (173 cm)</option>
+                    </select>
+
+                    <span>to</span>
+
+                    <select id="vsHeightMax">
+                        <option value="168">5' 6" (168 cm)</option>
+                        <option value="173">5' 8" (173 cm)</option>
+                        <option value="178">5' 10" (178 cm)</option>
+                        <option value="183" selected>6' 0" (183 cm)</option>
+                        <option value="188">6' 2" (188 cm)</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- RELIGION FILTER -->
+            <div class="vs-filter-group">
+
+                <label for="vsReligionFilter">Religion</label>
+
+                <select id="vsReligionFilter">
+                    <option value="">Any Religion</option>
+                    <option value="Hindu" selected>Hindu</option>
+                    <option value="Christian">Christian</option>
+                    <option value="Muslim">Muslim</option>
+                    <option value="Other">Other</option>
+                </select>
+
+            </div>
+
+
+            <!-- COMMUNITY FILTER -->
+            <div class="vs-filter-group">
+
+                <label for="vsCommunityFilter">Community</label>
+
+                <select id="vsCommunityFilter">
+                    <option value="">Any Community</option>
+                    <option value="Brahmin">Brahmin</option>
+                    <option value="Chettiar">Chettiar</option>
+                    <option value="Mudaliar">Mudaliar</option>
+                    <option value="Vanniyar">Vanniyar</option>
+                    <option value="Nadar">Nadar</option>
+                    <option value="Other">Other</option>
+                </select>
+
+            </div>
+
+
+            <!-- EDUCATION FILTER -->
+            <div class="vs-filter-group">
+
+                <label for="vsEducationFilter">Education</label>
+
+                <select id="vsEducationFilter">
+                    <option value="">Any Education</option>
+                    <option value="B.E.">B.E. / B.Tech</option>
+                    <option value="M.Tech">M.Tech</option>
+                    <option value="MBA">MBA</option>
+                    <option value="MCA">MCA</option>
+                    <option value="B.Sc">B.Sc</option>
+                    <option value="M.Sc">M.Sc</option>
+                    <option value="Ph.D">Ph.D</option>
+                </select>
+
+            </div>
+
+
+            <!-- OCCUPATION FILTER -->
+            <div class="vs-filter-group">
+
+                <label for="vsOccupationFilter">Occupation</label>
+
+                <select id="vsOccupationFilter">
+                    <option value="">Any Occupation</option>
+                    <option value="Software Engineer">Software Engineer</option>
+                    <option value="Project Manager">Project Manager</option>
+                    <option value="Business Analyst">Business Analyst</option>
+                    <option value="System Engineer">System Engineer</option>
+                    <option value="IT Consultant">IT Consultant</option>
+                    <option value="Product Analyst">Product Analyst</option>
+                </select>
+
+            </div>
+
+
+            <!-- LOCATION FILTER -->
+            <div class="vs-filter-group">
+
+                <label for="vsLocationFilter">Location</label>
+
+                <select id="vsLocationFilter">
+                    <option value="">Any Location</option>
+                    <option value="Tamil Nadu" selected>Tamil Nadu</option>
+                    <option value="Chennai">Chennai</option>
+                    <option value="Coimbatore">Coimbatore</option>
+                    <option value="Madurai">Madurai</option>
+                    <option value="Tiruchirappalli">Tiruchirappalli</option>
+                    <option value="Salem">Salem</option>
+                    <option value="Bangalore">Bangalore</option>
+                </select>
+
+            </div>
+
+
+            <!-- VERIFIED CHECKBOX -->
+            <div class="vs-filter-checkbox">
+                <label>
+                    <input type="checkbox" id="vsVerifiedOnly" checked>
+                    <span>Show only verified profiles</span>
+                </label>
+            </div>
+
+
+            <!-- APPLY FILTER BUTTON -->
+            <button type="button" class="vs-apply-filter-btn" id="vsApplyFilters">
+                <i class="fas fa-filter"></i>
+                Apply Filters
+            </button>
+
+        </aside>
+
+
+        <!-- MATCH RESULTS -->
+        <div class="vs-match-results">
+
+            <div class="vs-match-grid" id="vsMatchGrid">
+
+
+                <!-- MATCH CARD 1 -->
+                <article class="vs-match-card"
+                    data-name="Arjun Kumar"
+                    data-id="VS1002588"
+                    data-age="28"
+                    data-height="178"
+                    data-religion="Hindu"
+                    data-community="Brahmin"
+                    data-education="B.E."
+                    data-occupation="Software Engineer"
+                    data-location="Chennai"
+                    data-verified="true"
+                    data-match="92">
+
+                    <div class="vs-match-image-wrap">
+
+                        <img src="images/match-1.jpg"
+                             alt="Arjun Kumar"
+                             class="vs-match-image">
+
+                        <span class="vs-verified-badge">
+                            <i class="fas fa-check-circle"></i>
+                            Verified
+                        </span>
+
+                        <button class="vs-shortlist-btn"
+                                type="button"
+                                aria-label="Shortlist Arjun Kumar">
+                            <i class="far fa-heart"></i>
+                        </button>
+
+                        <span class="vs-match-percentage">92% Match</span>
+
+                    </div>
+
+                    <div class="vs-match-card-content">
+
+                        <div class="vs-match-name-row">
+                            <h3>Arjun Kumar</h3>
+                        </div>
+
+                        <p class="vs-match-basic">
+                            28 Years <span>|</span> 5' 10" (178 cm)
+                        </p>
+
+                        <div class="vs-match-details">
+
+                            <div>
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>B.E. (CSE)</span>
+                            </div>
+
+                            <div>
+                                <i class="fas fa-briefcase"></i>
+                                <span>Software Engineer</span>
+                            </div>
+
+                            <div>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Chennai, Tamil Nadu</span>
+                            </div>
+
+                        </div>
+
+                        <div class="vs-match-actions">
+
+                            <button type="button" class="vs-view-profile-btn">
+                                <i class="far fa-eye"></i>
+                                View Profile
+                            </button>
+
+                            <button type="button" class="vs-send-interest-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Like
+                            </button>
+
+                            <button type="button" class="vs-shortlist-action">
+                                <i class="far fa-bookmark"></i>
+                                Shortlist
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MATCH CARD 2 -->
+                <article class="vs-match-card"
+                    data-name="Karthik Raj"
+                    data-id="VS1002589"
+                    data-age="27"
+                    data-height="175"
+                    data-religion="Hindu"
+                    data-community="Chettiar"
+                    data-education="M.Tech"
+                    data-occupation="Project Manager"
+                    data-location="Coimbatore"
+                    data-verified="true"
+                    data-match="89">
+
+                    <div class="vs-match-image-wrap">
+
+                        <img src="images/match-2.jpg"
+                             alt="Karthik Raj"
+                             class="vs-match-image">
+
+                        <span class="vs-verified-badge">
+                            <i class="fas fa-check-circle"></i>
+                            Verified
+                        </span>
+
+                        <button class="vs-shortlist-btn" type="button"
+                                aria-label="Shortlist Karthik Raj">
+                            <i class="far fa-heart"></i>
+                        </button>
+
+                        <span class="vs-match-percentage">89% Match</span>
+
+                    </div>
+
+                    <div class="vs-match-card-content">
+
+                        <h3>Karthik Raj</h3>
+
+                        <p class="vs-match-basic">
+                            27 Years <span>|</span> 5' 9" (175 cm)
+                        </p>
+
+                        <div class="vs-match-details">
+
+                            <div>
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>M.Tech</span>
+                            </div>
+
+                            <div>
+                                <i class="fas fa-briefcase"></i>
+                                <span>Project Manager</span>
+                            </div>
+
+                            <div>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Coimbatore, Tamil Nadu</span>
+                            </div>
+
+                        </div>
+
+                        <div class="vs-match-actions">
+
+                            <button type="button" class="vs-view-profile-btn">
+                                <i class="far fa-eye"></i>
+                                View Profile
+                            </button>
+
+                            <button type="button" class="vs-send-interest-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Like
+                            </button>
+
+                            <button type="button" class="vs-shortlist-action">
+                                <i class="far fa-bookmark"></i>
+                                Shortlist
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MATCH CARD 3 -->
+                <article class="vs-match-card"
+                    data-name="Rohit Narayanan"
+                    data-id="VS1002590"
+                    data-age="29"
+                    data-height="180"
+                    data-religion="Hindu"
+                    data-community="Mudaliar"
+                    data-education="MBA"
+                    data-occupation="Business Analyst"
+                    data-location="Chennai"
+                    data-verified="true"
+                    data-match="87">
+
+                    <div class="vs-match-image-wrap">
+
+                        <img src="images/match-3.jpg"
+                             alt="Rohit Narayanan"
+                             class="vs-match-image">
+
+                        <span class="vs-verified-badge">
+                            <i class="fas fa-check-circle"></i>
+                            Verified
+                        </span>
+
+                        <button class="vs-shortlist-btn" type="button"
+                                aria-label="Shortlist Rohit Narayanan">
+                            <i class="far fa-heart"></i>
+                        </button>
+
+                        <span class="vs-match-percentage">87% Match</span>
+
+                    </div>
+
+                    <div class="vs-match-card-content">
+
+                        <h3>Rohit Narayanan</h3>
+
+                        <p class="vs-match-basic">
+                            29 Years <span>|</span> 5' 11" (180 cm)
+                        </p>
+
+                        <div class="vs-match-details">
+
+                            <div>
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>MBA</span>
+                            </div>
+
+                            <div>
+                                <i class="fas fa-briefcase"></i>
+                                <span>Business Analyst</span>
+                            </div>
+
+                            <div>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Chennai, Tamil Nadu</span>
+                            </div>
+
+                        </div>
+
+                        <div class="vs-match-actions">
+
+                            <button type="button" class="vs-view-profile-btn">
+                                <i class="far fa-eye"></i>
+                                View Profile
+                            </button>
+
+                            <button type="button" class="vs-send-interest-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Like
+                            </button>
+
+                            <button type="button" class="vs-shortlist-action">
+                                <i class="far fa-bookmark"></i>
+                                Shortlist
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MATCH CARD 4 -->
+                <article class="vs-match-card"
+                    data-name="Vignesh S"
+                    data-id="VS1002591"
+                    data-age="26"
+                    data-height="173"
+                    data-religion="Hindu"
+                    data-community="Nadar"
+                    data-education="B.E."
+                    data-occupation="System Engineer"
+                    data-location="Madurai"
+                    data-verified="true"
+                    data-match="85">
+
+                    <div class="vs-match-image-wrap">
+
+                        <img src="images/match-4.jpg"
+                             alt="Vignesh S"
+                             class="vs-match-image">
+
+                        <span class="vs-verified-badge">
+                            <i class="fas fa-check-circle"></i>
+                            Verified
+                        </span>
+
+                        <button class="vs-shortlist-btn" type="button"
+                                aria-label="Shortlist Vignesh S">
+                            <i class="far fa-heart"></i>
+                        </button>
+
+                        <span class="vs-match-percentage">85% Match</span>
+
+                    </div>
+
+                    <div class="vs-match-card-content">
+
+                        <h3>Vignesh S</h3>
+
+                        <p class="vs-match-basic">
+                            26 Years <span>|</span> 5' 8" (173 cm)
+                        </p>
+
+                        <div class="vs-match-details">
+
+                            <div>
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>B.E. (ECE)</span>
+                            </div>
+
+                            <div>
+                                <i class="fas fa-briefcase"></i>
+                                <span>System Engineer</span>
+                            </div>
+
+                            <div>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Madurai, Tamil Nadu</span>
+                            </div>
+
+                        </div>
+
+                        <div class="vs-match-actions">
+
+                            <button type="button" class="vs-view-profile-btn">
+                                <i class="far fa-eye"></i>
+                                View Profile
+                            </button>
+
+                            <button type="button" class="vs-send-interest-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Like
+                            </button>
+
+                            <button type="button" class="vs-shortlist-action">
+                                <i class="far fa-bookmark"></i>
+                                Shortlist
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MATCH CARD 5 -->
+                <article class="vs-match-card"
+                    data-name="Praveen Kumar"
+                    data-id="VS1002592"
+                    data-age="30"
+                    data-height="175"
+                    data-religion="Hindu"
+                    data-community="Brahmin"
+                    data-education="MCA"
+                    data-occupation="IT Consultant"
+                    data-location="Tiruchirappalli"
+                    data-verified="true"
+                    data-match="84">
+
+                    <div class="vs-match-image-wrap">
+
+                        <img src="images/match-5.jpg"
+                             alt="Praveen Kumar"
+                             class="vs-match-image">
+
+                        <span class="vs-verified-badge">
+                            <i class="fas fa-check-circle"></i>
+                            Verified
+                        </span>
+
+                        <button class="vs-shortlist-btn" type="button"
+                                aria-label="Shortlist Praveen Kumar">
+                            <i class="far fa-heart"></i>
+                        </button>
+
+                        <span class="vs-match-percentage">84% Match</span>
+
+                    </div>
+
+                    <div class="vs-match-card-content">
+
+                        <h3>Praveen Kumar</h3>
+
+                        <p class="vs-match-basic">
+                            30 Years <span>|</span> 5' 9" (175 cm)
+                        </p>
+
+                        <div class="vs-match-details">
+
+                            <div>
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>MCA</span>
+                            </div>
+
+                            <div>
+                                <i class="fas fa-briefcase"></i>
+                                <span>IT Consultant</span>
+                            </div>
+
+                            <div>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Tiruchirappalli, Tamil Nadu</span>
+                            </div>
+
+                        </div>
+
+                        <div class="vs-match-actions">
+
+                            <button type="button" class="vs-view-profile-btn">
+                                <i class="far fa-eye"></i>
+                                View Profile
+                            </button>
+
+                            <button type="button" class="vs-send-interest-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Like
+                            </button>
+
+                            <button type="button" class="vs-shortlist-action">
+                                <i class="far fa-bookmark"></i>
+                                Shortlist
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MATCH CARD 6 -->
+                <article class="vs-match-card"
+                    data-name="Sanjay M"
+                    data-id="VS1002593"
+                    data-age="27"
+                    data-height="178"
+                    data-religion="Hindu"
+                    data-community="Chettiar"
+                    data-education="B.Tech"
+                    data-occupation="Product Analyst"
+                    data-location="Salem"
+                    data-verified="true"
+                    data-match="83">
+
+                    <div class="vs-match-image-wrap">
+
+                        <img src="images/match-6.jpg"
+                             alt="Sanjay M"
+                             class="vs-match-image">
+
+                        <span class="vs-verified-badge">
+                            <i class="fas fa-check-circle"></i>
+                            Verified
+                        </span>
+
+                        <button class="vs-shortlist-btn" type="button"
+                                aria-label="Shortlist Sanjay M">
+                            <i class="far fa-heart"></i>
+                        </button>
+
+                        <span class="vs-match-percentage">83% Match</span>
+
+                    </div>
+
+                    <div class="vs-match-card-content">
+
+                        <h3>Sanjay M</h3>
+
+                        <p class="vs-match-basic">
+                            27 Years <span>|</span> 5' 10" (178 cm)
+                        </p>
+
+                        <div class="vs-match-details">
+
+                            <div>
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>B.Tech</span>
+                            </div>
+
+                            <div>
+                                <i class="fas fa-briefcase"></i>
+                                <span>Product Analyst</span>
+                            </div>
+
+                            <div>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Salem, Tamil Nadu</span>
+                            </div>
+
+                        </div>
+
+                        <div class="vs-match-actions">
+
+                            <button type="button" class="vs-view-profile-btn">
+                                <i class="far fa-eye"></i>
+                                View Profile
+                            </button>
+
+                            <button type="button" class="vs-send-interest-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Like
+                            </button>
+
+                            <button type="button" class="vs-shortlist-action">
+                                <i class="far fa-bookmark"></i>
+                                Shortlist
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- NO MATCHES MESSAGE -->
+            <div class="vs-no-matches" id="vsNoMatches" style="display:none;">
+
+                <i class="fas fa-user-slash"></i>
+                <h3>No Matches Found</h3>
+                <p>Try changing your filters to discover more compatible profiles.</p>
+
+                <button type="button" id="vsResetNoMatches">
+                    Reset Filters
+                </button>
+
+            </div>
+
+
+            <!-- PAGINATION -->
+            <div class="vs-match-pagination">
+
+                <p>
+                    Showing <strong id="vsShowingCount">1 – 6</strong>
+                    of <strong id="vsTotalMatches">1,248</strong> matches
+                </p>
+
+                <div class="vs-pagination-buttons">
+
+                    <button type="button" aria-label="Previous page"
+                            id="vsPreviousPage" disabled>
+                        <i class="fas fa-angle-double-left"></i>
+                    </button>
+
+                    <button type="button" class="active">1</button>
+                    <button type="button">2</button>
+                    <button type="button">3</button>
+                    <button type="button">4</button>
+                    <button type="button">5</button>
+
+                    <span>...</span>
+
+                    <button type="button">208</button>
+
+                    <button type="button" aria-label="Next page"
+                            id="vsNextPage">
+                        <i class="fas fa-angle-double-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+</main>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================
+     LOGOUT CONFIRMATION POPUP
+====================================== -->
+
+<div class="vs-logout-modal" id="vsLogoutModal">
+
+    <div class="vs-logout-modal-overlay"
+         id="vsLogoutModalOverlay"></div>
+
+
+    <div class="vs-logout-modal-card">
+
+        <div class="vs-logout-modal-icon">
+            <i class="fas fa-arrow-right-from-bracket"></i>
+        </div>
+
+
+        <h2>Logout Confirmation</h2>
+
+        <p>
+            Are you sure you want to logout from your account?
+        </p>
+
+
+        <div class="vs-logout-modal-actions">
+
+            <button type="button"
+                    class="vs-logout-cancel"
+                    id="vsLogoutCancel">
+
+                No, Stay
+
+            </button>
+
+
+            <button type="button"
+                    class="vs-logout-confirm"
+                    id="vsLogoutConfirm">
+
+                Yes, Logout
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- Dashboard JavaScript -->
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Member Dashboard | VivahaSangam</title>
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/res-dashboard.css">
+
+</head>
+
+<body>
+
+<div class="vs-dashboard-wrapper">
+
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
+
+    <aside class="vs-dashboard-sidebar" id="vsDashboardSidebar">
+
+        <!-- LOGO -->
+        <div class="vs-sidebar-logo">
+
+            <a href="index.html">
+                <img src="images/logo.png"
+                     alt="VivahaSangam Logo">
+            </a>
+
+        </div>
+
+
+        <!-- SIDEBAR NAVIGATION -->
+        <nav class="vs-sidebar-navigation">
+
+            <span class="vs-sidebar-menu-label">
+                MAIN MENU
+            </span>
+
+            <ul class="vs-sidebar-menu">
+
+                <!-- DASHBOARD -->
+                <li>
+                    <a href="dashboard.html">
+                        <i class="fas fa-border-all"></i>
+                        <span>Dashboard Overview</span>
+                    </a>
+                </li>
+
+                <!-- PROFILE -->
+                <li class="active">
+                    <a href="my-profile.html">
+                        <i class="far fa-user"></i>
+                        <span>My Profile</span>
+                    </a>
+                </li>
+
+                <!-- BROWSE MATCHES -->
+                <li>
+                    <a href="browse-matches.html">
+                        <i class="fas fa-magnifying-glass"></i>
+                        <span>Browse Matches</span>
+                    </a>
+                </li>
+
+                <!-- INTERESTS -->
+                <li>
+                    <a href="interests.html">
+                        <i class="far fa-heart"></i>
+                        <span>Interests & Requests</span>
+                    </a>
+                </li>
+
+                <!-- SUBSCRIPTION -->
+                <li>
+                    <a href="subscription.html">
+                        <i class="fas fa-crown"></i>
+                        <span>Subscription Plan</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+
+        <!-- SIDEBAR LOGOUT -->
+        <div class="vs-sidebar-bottom">
+
+            <button type="button"
+                    class="vs-sidebar-logout"
+                    id="vsLogoutButton">
+
+                <i class="fas fa-arrow-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- SIDEBAR OVERLAY -->
+    <div class="vs-sidebar-overlay"
+         id="vsSidebarOverlay"></div>
+<!-- =====================================
+         MAIN DASHBOARD AREA
+    ====================================== -->
+
+    <div class="vs-dashboard-main">
+
+
+        <!-- =====================================
+             FIXED HEADER
+        ====================================== -->
+
+        <header class="vs-dashboard-header">
+
+
+            <!-- HEADER LEFT -->
+            <div class="vs-header-left">
+
+                <!-- SIDEBAR TOGGLE -->
+                <button type="button"
+                        class="vs-sidebar-toggle"
+                        id="vsSidebarToggle"
+                        aria-label="Toggle sidebar">
+
+                    <i class="fas fa-bars"></i>
+
+                </button>
+
+
+                <!-- PAGE TITLE -->
+                <div class="vs-header-page-title">
+
+                    <h1>Dashboard Overview</h1>
+
+                    <p>
+                        Welcome back! Here's your matrimonial journey.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- HEADER RIGHT -->
+            <div class="vs-header-right">
+
+
+                <!-- NOTIFICATION -->
+                <div class="vs-header-notification">
+
+                    <button type="button"
+                            class="vs-header-icon-btn"
+                            id="vsNotificationButton"
+                            aria-label="Notifications">
+
+                        <i class="far fa-bell"></i>
+
+                        <span class="vs-notification-badge">3</span>
+
+                    </button>
+
+
+                    <!-- NOTIFICATION DROPDOWN -->
+                    <div class="vs-notification-dropdown"
+                         id="vsNotificationDropdown">
+
+                        <div class="vs-notification-dropdown-header">
+
+                            <h3>Notifications</h3>
+
+                            <span>3 New</span>
+
+                        </div>
+
+
+                        <div class="vs-notification-list">
+
+                            <a href="interests.html"
+                               class="vs-notification-item">
+
+                                <span class="vs-notification-item-icon interest">
+                                    <i class="fas fa-heart"></i>
+                                </span>
+
+                                <div>
+                                    <h4>New Interest Received</h4>
+                                    <p>Someone has shown interest in your profile.</p>
+                                    <small>10 minutes ago</small>
+                                </div>
+
+                            </a>
+
+
+                            <a href="browse-matches.html"
+                               class="vs-notification-item">
+
+                                <span class="vs-notification-item-icon match">
+                                    <i class="fas fa-user-check"></i>
+                                </span>
+
+                                <div>
+                                    <h4>New Match Found</h4>
+                                    <p>A new profile matches your preferences.</p>
+                                    <small>2 hours ago</small>
+                                </div>
+
+                            </a>
+
+
+                            <a href="subscription.html"
+                               class="vs-notification-item">
+
+                                <span class="vs-notification-item-icon subscription">
+                                    <i class="fas fa-crown"></i>
+                                </span>
+
+                                <div>
+                                    <h4>Subscription Reminder</h4>
+                                    <p>Check your current membership details.</p>
+                                    <small>Yesterday</small>
+                                </div>
+
+                            </a>
+
+                        </div>
+
+
+                        <a href="notifications.html"
+                           class="vs-notification-view-all">
+                            View All Notifications
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DARK MODE -->
+                <button type="button"
+                        class="vs-header-icon-btn"
+                        id="vsDashboardThemeToggle"
+                        aria-label="Toggle dark mode"
+                        title="Dark Mode">
+
+                    <i class="fas fa-moon"></i>
+
+                </button>
+
+
+
+                <!-- RTL -->
+                <button type="button"
+                        class="vs-header-icon-btn"
+                        id="vsDashboardRtlToggle"
+                        aria-label="Toggle RTL mode"
+                        title="RTL Mode">
+
+                    <i class="fas fa-right-left"></i>
+
+                </button>
+
+
+
+                <!-- HEADER DIVIDER -->
+                <span class="vs-header-divider"></span>
+
+
+
+                <!-- MEMBER PROFILE -->
+                <div class="vs-header-member-profile">
+
+                    <button type="button"
+                            class="vs-member-profile-button"
+                            id="vsMemberProfileButton">
+
+                        <img src="images/member-profile.jpg"
+                             alt="Priya Sharma"
+                             class="vs-member-avatar">
+
+
+                        <div class="vs-member-details">
+
+                            <h4>Priya Sharma</h4>
+
+                            <span>
+                                <i class="fas fa-crown"></i>
+                                Premium Member
+                            </span>
+
+                        </div>
+
+
+                        <i class="fas fa-chevron-down vs-member-dropdown-icon"></i>
+
+                    </button>
+
+
+                    <!-- PROFILE DROPDOWN -->
+                    <div class="vs-member-dropdown"
+                         id="vsMemberDropdown">
+
+                        <div class="vs-member-dropdown-info">
+
+                            <img src="images/member-profile.jpg"
+                                 alt="Priya Sharma">
+
+                            <div>
+                                <h4>Priya Sharma</h4>
+                                <span>Premium Member</span>
+                            </div>
+
+                        </div>
+
+
+                        <a href="my-profile.html">
+                            <i class="far fa-user"></i>
+                            My Profile
+                        </a>
+
+                        <a href="subscription.html">
+                            <i class="fas fa-crown"></i>
+                            My Subscription
+                        </a>
+
+                        <a href="settings.html">
+                            <i class="fas fa-gear"></i>
+                            Account Settings
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+<main class="vs-dashboard-content">
+
+    
+<!-- ==========================================
+     MY PROFILE PAGE CONTENT
+========================================== -->
+
+<div class="vs-dashboard-content">
+
+    <!-- PAGE INTRO -->
+    <section class="vs-profile-page-intro">
+        <div>
+            <span class="vs-profile-eyebrow">YOUR MATRIMONIAL JOURNEY</span>
+            <h2>My Profile</h2>
+            <p>View and manage your matrimonial profile details.</p>
+        </div>
+    </section>
+
+
+    <!-- ======================================
+         MAIN PROFILE LAYOUT
+    ======================================= -->
+
+    <section class="vs-profile-layout">
+
+        <!-- LEFT COLUMN -->
+        <div class="vs-profile-left-column">
+
+            <!-- PROFILE SUMMARY -->
+            <div class="vs-profile-sidebar-card">
+
+                <div class="vs-profile-top-info">
+
+                    <div class="vs-profile-photo-wrapper">
+
+                        <img
+                            src="images/member-profile.jpg"
+                            alt="Priya Sharma"
+                            class="vs-profile-main-photo"
+                        >
+
+                        <button
+                            class="vs-profile-camera-btn"
+                            type="button"
+                            aria-label="Change profile photo"
+                        >
+                            <i class="fas fa-camera"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="vs-profile-identity">
+
+                        <h2>Priya Sharma</h2>
+
+                        <span class="vs-profile-id">
+                            Profile ID: VS1002587
+                        </span>
+
+                        <span class="vs-profile-verified">
+                            <i class="fas fa-check-circle"></i>
+                            Verified Profile
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BASIC INFORMATION -->
+                <div class="vs-profile-basic-info">
+
+                    <div>
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>25 Years</span>
+                    </div>
+
+                    <div>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Chennai, Tamil Nadu</span>
+                    </div>
+
+                    <div>
+                        <i class="fas fa-briefcase"></i>
+                        <span>Software Engineer</span>
+                    </div>
+
+                </div>
+
+
+                <!-- PROFILE COMPLETION -->
+                <div class="vs-profile-completion">
+
+                    <div class="vs-completion-heading">
+                        <h3>Profile Completion</h3>
+                        <span>85%</span>
+                    </div>
+
+                    <div class="vs-completion-progress">
+                        <span style="width: 85%;"></span>
+                    </div>
+
+                    <div class="vs-profile-completion-bottom">
+
+                        <div class="vs-profile-checklist">
+
+                            <div class="completed">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Basic Details</span>
+                            </div>
+
+                            <div class="completed">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Education & Career</span>
+                            </div>
+
+                            <div class="completed">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Family Details</span>
+                            </div>
+
+                            <div class="completed">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Lifestyle Details</span>
+                            </div>
+
+                            <div class="incomplete">
+                                <i class="far fa-circle"></i>
+                                <span>Partner Preferences</span>
+                            </div>
+
+                        </div>
+
+                        <button
+                            class="vs-edit-profile-main-btn"
+                            type="button"
+                        >
+                            <i class="fas fa-pen"></i>
+                            Edit Profile
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROFILE INSIGHTS -->
+            <div class="vs-profile-insights-card">
+
+                <div class="vs-left-section-heading">
+                    <i class="fas fa-chart-bar"></i>
+                    <h3>Profile Insights</h3>
+                </div>
+
+                <div class="vs-insights-grid">
+
+                    <div class="vs-insight-item">
+                        <i class="fas fa-eye"></i>
+                        <strong>128</strong>
+                        <span>Profile Views</span>
+                    </div>
+
+                    <div class="vs-insight-item">
+                        <i class="fas fa-heart"></i>
+                        <strong>18</strong>
+                        <span>Interests</span>
+                    </div>
+
+                    <div class="vs-insight-item">
+                        <i class="fas fa-bookmark"></i>
+                        <strong>24</strong>
+                        <span>Shortlisted</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROFILE VISIBILITY -->
+            <div class="vs-profile-visibility-card">
+
+                <div class="vs-left-section-heading">
+                    <i class="fas fa-eye"></i>
+                    <h3>Profile Visibility</h3>
+                </div>
+
+                <div class="vs-visibility-content">
+
+                    <span class="vs-visibility-status">
+                        <i class="fas fa-check-circle"></i>
+                        Visible to all members
+                    </span>
+
+                    <button
+                        class="vs-visibility-change-btn"
+                        type="button"
+                    >
+                        Change
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK TIPS -->
+            <div class="vs-profile-tips-card">
+
+                <div class="vs-left-section-heading">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Quick Tips</h3>
+                </div>
+
+                <div class="vs-profile-tips-list">
+
+                    <div>
+                        <i class="fas fa-check-circle"></i>
+                        <span>Add more photos to get more profile views.</span>
+                    </div>
+
+                    <div>
+                        <i class="fas fa-check-circle"></i>
+                        <span>Keep your profile details up to date.</span>
+                    </div>
+
+                    <div>
+                        <i class="fas fa-check-circle"></i>
+                        <span>Complete partner preferences for better matches.</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ======================================
+             RIGHT COLUMN
+        ======================================= -->
+
+        <div class="vs-profile-details-area">
+
+            <!-- PROFILE TABS -->
+            <div class="vs-profile-tabs">
+
+                <button
+                    class="vs-profile-tab active"
+                    type="button"
+                    data-tab="details"
+                >
+                    <i class="fas fa-user"></i>
+                    Profile Details
+                </button>
+
+                <button
+                    class="vs-profile-tab"
+                    type="button"
+                    data-tab="photos"
+                >
+                    <i class="far fa-image"></i>
+                    Photos
+                </button>
+
+                <button
+                    class="vs-profile-tab"
+                    type="button"
+                    data-tab="documents"
+                >
+                    <i class="far fa-file-alt"></i>
+                    Documents
+                </button>
+
+                <button
+                    class="vs-profile-tab"
+                    type="button"
+                    data-tab="visibility"
+                >
+                    <i class="far fa-eye"></i>
+                    Profile Visibility
+                </button>
+
+            </div>
+
+
+            <!-- ==================================
+                 TAB 1: PROFILE DETAILS
+            =================================== -->
+
+            <div
+                class="vs-profile-tab-content"
+                id="vsTabDetails"
+                style="display: block;"
+            >
+
+                <!-- PERSONAL INFORMATION -->
+                <div class="vs-profile-info-card">
+
+                    <div class="vs-info-card-heading">
+
+                        <div>
+                            <i class="fas fa-user"></i>
+                            <h3>Personal Information</h3>
+                        </div>
+
+                        <button class="vs-info-edit-btn" type="button">
+                            <i class="fas fa-pen"></i>
+                            Edit
+                        </button>
+
+                    </div>
+
+                    <div class="vs-info-grid">
+
+                        <div class="vs-info-item">
+                            <span>Date of Birth</span>
+                            <strong>12 August 2001</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Height</span>
+                            <strong>5' 4" (163 cm)</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Religion</span>
+                            <strong>Hindu</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Community</span>
+                            <strong>Brahmin</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Mother Tongue</span>
+                            <strong>Tamil</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Marital Status</span>
+                            <strong>Never Married</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- EDUCATION & CAREER -->
+                <div class="vs-profile-info-card">
+
+                    <div class="vs-info-card-heading">
+
+                        <div>
+                            <i class="fas fa-graduation-cap"></i>
+                            <h3>Education & Career</h3>
+                        </div>
+
+                        <button class="vs-info-edit-btn" type="button">
+                            <i class="fas fa-pen"></i>
+                            Edit
+                        </button>
+
+                    </div>
+
+                    <div class="vs-info-grid">
+
+                        <div class="vs-info-item">
+                            <span>Qualification</span>
+                            <strong>B.E. (Computer Science)</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>College</span>
+                            <strong>Anna University</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Occupation</span>
+                            <strong>Software Engineer</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Company</span>
+                            <strong>TCS</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Annual Income</span>
+                            <strong>₹8,00,000</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FAMILY DETAILS -->
+                <div class="vs-profile-info-card">
+
+                    <div class="vs-info-card-heading">
+
+                        <div>
+                            <i class="fas fa-users"></i>
+                            <h3>Family Details</h3>
+                        </div>
+
+                        <button class="vs-info-edit-btn" type="button">
+                            <i class="fas fa-pen"></i>
+                            Edit
+                        </button>
+
+                    </div>
+
+                    <div class="vs-info-grid">
+
+                        <div class="vs-info-item">
+                            <span>Father's Name</span>
+                            <strong>R. Suresh</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Mother's Name</span>
+                            <strong>L. Meena</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Siblings</span>
+                            <strong>1 Brother</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Family Type</span>
+                            <strong>Nuclear Family</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Family Location</span>
+                            <strong>Chennai</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- LIFESTYLE DETAILS -->
+                <div class="vs-profile-info-card">
+
+                    <div class="vs-info-card-heading">
+
+                        <div>
+                            <i class="fas fa-leaf"></i>
+                            <h3>Lifestyle Details</h3>
+                        </div>
+
+                        <button class="vs-info-edit-btn" type="button">
+                            <i class="fas fa-pen"></i>
+                            Edit
+                        </button>
+
+                    </div>
+
+                    <div class="vs-info-grid">
+
+                        <div class="vs-info-item">
+                            <span>Food Habits</span>
+                            <strong>Vegetarian</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Smoking</span>
+                            <strong>No</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Drinking</span>
+                            <strong>No</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Hobbies & Interests</span>
+                            <strong>Reading, Travel, Music</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PARTNER PREFERENCES -->
+                <div class="vs-profile-info-card">
+
+                    <div class="vs-info-card-heading">
+
+                        <div>
+                            <i class="fas fa-heart"></i>
+                            <h3>Partner Preferences</h3>
+                        </div>
+
+                        <button class="vs-info-edit-btn" type="button">
+                            <i class="fas fa-pen"></i>
+                            Edit
+                        </button>
+
+                    </div>
+
+                    <div class="vs-info-grid">
+
+                        <div class="vs-info-item">
+                            <span>Preferred Age</span>
+                            <strong>25 – 30 Years</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Preferred Height</span>
+                            <strong>5' 5" – 6' 0"</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Education</span>
+                            <strong>Graduate / Post Graduate</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Occupation</span>
+                            <strong>Working Professional</strong>
+                        </div>
+
+                        <div class="vs-info-item">
+                            <span>Location</span>
+                            <strong>Tamil Nadu</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================
+                 TAB 2: PHOTOS
+            =================================== -->
+
+            <div
+                class="vs-profile-tab-content"
+                id="vsTabPhotos"
+                style="display: none;"
+            >
+
+                <div class="vs-profile-info-card">
+
+                    <div class="vs-info-card-heading">
+                        <div>
+                            <i class="far fa-image"></i>
+                            <h3>My Photos</h3>
+                        </div>
+
+                        <button
+                            type="button"
+                            class="vs-photo-upload-btn"
+                            id="vsPhotoUploadButton"
+                        >
+                            <i class="fas fa-plus"></i>
+                            Add Photo
+                        </button>
+                    </div>
+
+                    <p class="vs-profile-tab-description">
+                        Manage your profile photos and choose your main display picture.
+                    </p>
+
+                    <input
+                        type="file"
+                        id="vsGalleryPhotoInput"
+                        accept="image/*"
+                        multiple
+                        hidden
+                    >
+
+                    <div class="vs-profile-photo-gallery" id="vsProfilePhotoGallery">
+
+                        <div class="vs-gallery-photo">
+                            <img
+                                src="images/member-profile.jpg"
+                                alt="Profile photo"
+                            >
+                            <span class="vs-main-photo-label">Main Photo</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================
+                 TAB 3: DOCUMENTS
+            =================================== -->
+
+            <div
+                class="vs-profile-tab-content"
+                id="vsTabDocuments"
+                style="display: none;"
+            >
+
+                <div class="vs-profile-info-card">
+
+                    <div class="vs-info-card-heading">
+                        <div>
+                            <i class="far fa-file-alt"></i>
+                            <h3>My Documents</h3>
+                        </div>
+                    </div>
+
+                    <p class="vs-profile-tab-description">
+                        Manage your verification documents.
+                    </p>
+
+                    <div class="vs-document-list">
+
+                        <div class="vs-document-item">
+
+                            <div class="vs-document-icon">
+                                <i class="fas fa-id-card"></i>
+                            </div>
+
+                            <div class="vs-document-info">
+                                <strong>Identity Proof</strong>
+                                <span>Verification document</span>
+                            </div>
+
+                            <span class="vs-document-status">
+                                <i class="fas fa-check-circle"></i>
+                                Verified
+                            </span>
+
+                        </div>
+
+
+                        <div class="vs-document-item">
+
+                            <div class="vs-document-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+
+                            <div class="vs-document-info">
+                                <strong>Education Certificate</strong>
+                                <span>Education verification</span>
+                            </div>
+
+                            <span class="vs-document-pending">
+                                <i class="far fa-clock"></i>
+                                Pending
+                            </span>
+
+                        </div>
+
+
+                        <div class="vs-document-item">
+
+                            <div class="vs-document-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+
+                            <div class="vs-document-info">
+                                <strong>Address Proof</strong>
+                                <span>Address verification</span>
+                            </div>
+
+                            <span class="vs-document-not-uploaded">
+                                Not Uploaded
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="vs-document-upload-btn"
+                        id="vsDocumentUploadButton"
+                    >
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        Upload Document
+                    </button>
+
+                    <input
+                        type="file"
+                        id="vsDocumentFileInput"
+                        accept=".pdf,.jpg,.jpeg,.png"
+                        hidden
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================
+                 TAB 4: PROFILE VISIBILITY
+            =================================== -->
+
+            <div
+                class="vs-profile-tab-content"
+                id="vsTabVisibility"
+                style="display: none;"
+            >
+
+                <div class="vs-profile-info-card">
+
+                    <div class="vs-info-card-heading">
+                        <div>
+                            <i class="fas fa-eye"></i>
+                            <h3>Profile Visibility Settings</h3>
+                        </div>
+                    </div>
+
+                    <p class="vs-profile-tab-description">
+                        Control how other members discover and view your profile.
+                    </p>
+
+                    <div class="vs-visibility-settings">
+
+                        <div class="vs-visibility-setting-item">
+
+                            <div class="vs-visibility-setting-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+
+                            <div>
+                                <strong>Visible to all members</strong>
+                                <p>Your profile can appear in member searches.</p>
+                            </div>
+
+                            <span class="vs-setting-current-status">
+                                Active
+                            </span>
+
+                        </div>
+
+
+                        <div class="vs-visibility-setting-item">
+
+                            <div class="vs-visibility-setting-icon">
+                                <i class="fas fa-user-shield"></i>
+                            </div>
+
+                            <div>
+                                <strong>Profile Privacy</strong>
+                                <p>Manage who can discover your profile.</p>
+                            </div>
+
+                            <button
+                                class="vs-visibility-change-btn"
+                                type="button"
+                            >
+                                Change
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ======================================
+         PHOTO INPUT FOR MAIN PROFILE
+    ======================================= -->
+
+    <input
+        type="file"
+        id="vsProfilePhotoInput"
+        accept="image/*"
+        hidden
+    >
+
+
+    <!-- ======================================
+         EDIT PROFILE MODAL
+    ======================================= -->
+
+    <div
+        class="vs-profile-modal"
+        id="vsProfileEditModal"
+    >
+
+        <div class="vs-profile-modal-content">
+
+            <div class="vs-profile-modal-header">
+
+                <h3 id="vsProfileModalTitle">Edit Profile</h3>
+
+                <button
+                    type="button"
+                    id="vsProfileModalClose"
+                    aria-label="Close edit modal"
+                >
+                    <i class="fas fa-times"></i>
+                </button>
+
+            </div>
+
+            <form id="vsProfileEditForm">
+
+                <div
+                    class="vs-profile-form-fields"
+                    id="vsProfileFormFields"
+                ></div>
+
+                <div class="vs-profile-modal-actions">
+
+                    <button
+                        type="button"
+                        id="vsProfileModalCancel"
+                    >
+                        Cancel
+                    </button>
+
+                    <button type="submit">
+                        Save Changes
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- ======================================
+         PROFILE VISIBILITY MODAL
+    ======================================= -->
+
+    <div
+        class="vs-profile-modal"
+        id="vsVisibilityModal"
+    >
+
+        <div class="vs-profile-modal-content vs-visibility-modal-content">
+
+            <div class="vs-profile-modal-header">
+
+                <h3>Profile Visibility</h3>
+
+                <button
+                    type="button"
+                    id="vsVisibilityModalClose"
+                    aria-label="Close visibility modal"
+                >
+                    <i class="fas fa-times"></i>
+                </button>
+
+            </div>
+
+            <p>Choose who can view your matrimonial profile.</p>
+
+            <label class="vs-visibility-option">
+
+                <input
+                    type="radio"
+                    name="profileVisibility"
+                    value="visible"
+                    checked
+                >
+
+                <span>
+                    <strong>Visible to all members</strong>
+                    <small>All members can discover your profile.</small>
+                </span>
+
+            </label>
+
+            <label class="vs-visibility-option">
+
+                <input
+                    type="radio"
+                    name="profileVisibility"
+                    value="hidden"
+                >
+
+                <span>
+                    <strong>Hidden profile</strong>
+                    <small>Your profile will not appear in member searches.</small>
+                </span>
+
+            </label>
+
+            <div class="vs-profile-modal-actions">
+
+                <button
+                    type="button"
+                    id="vsVisibilityCancel"
+                >
+                    Cancel
+                </button>
+
+                <button
+                    type="button"
+                    id="vsVisibilitySave"
+                >
+                    Save Changes
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- MY PROFILE CONTENT END -->
+
+</main>
+    </section>
+
+</div>
+
+<!-- MY PROFILE CONTENT END -->
+
+
+
+
+</div>
+
+</div>
+
+
+
+<!-- =====================================
+     LOGOUT CONFIRMATION POPUP
+====================================== -->
+
+<div class="vs-logout-modal" id="vsLogoutModal">
+
+    <div class="vs-logout-modal-overlay"
+         id="vsLogoutModalOverlay"></div>
+
+
+    <div class="vs-logout-modal-card">
+
+        <div class="vs-logout-modal-icon">
+            <i class="fas fa-arrow-right-from-bracket"></i>
+        </div>
+
+
+        <h2>Logout Confirmation</h2>
+
+        <p>
+            Are you sure you want to logout from your account?
+        </p>
+
+
+        <div class="vs-logout-modal-actions">
+
+            <button type="button"
+                    class="vs-logout-cancel"
+                    id="vsLogoutCancel">
+
+                No, Stay
+
+            </button>
+
+
+            <button type="button"
+                    class="vs-logout-confirm"
+                    id="vsLogoutConfirm">
+
+                Yes, Logout
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- Dashboard JavaScript -->
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>
