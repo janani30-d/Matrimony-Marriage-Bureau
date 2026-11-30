@@ -1,0 +1,3108 @@
+
+/* ==========================================
+   RESPONSIVE + RTL
+   VIVAHASANGAM DASHBOARD
+========================================== */
+
+
+/* ==========================================
+   RTL BASE
+========================================== */
+
+html[dir="rtl"] body {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-dashboard-sidebar {
+    left: auto;
+    right: 0;
+    border-right: none;
+    border-left: 1px solid var(--vs-border);
+}
+
+html[dir="rtl"] .vs-dashboard-main {
+    margin-left: 0;
+    margin-right: var(--vs-sidebar-width);
+}
+
+html[dir="rtl"] .vs-dashboard-header {
+    left: 0;
+    right: var(--vs-sidebar-width);
+}
+
+html[dir="rtl"] .vs-header-left,
+html[dir="rtl"] .vs-header-right {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-sidebar-menu li a {
+    flex-direction: row;
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-sidebar-menu-label {
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-member-details {
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-member-profile-button {
+    flex-direction: row;
+}
+
+html[dir="rtl"] .vs-member-dropdown-icon {
+    margin-left: 0;
+    margin-right: 5px;
+}
+
+html[dir="rtl"] .vs-member-dropdown {
+    right: auto;
+    left: 0;
+}
+
+html[dir="rtl"] .vs-notification-dropdown {
+    right: auto;
+    left: 0;
+}
+
+html[dir="rtl"] .vs-notification-dropdown-header,
+html[dir="rtl"] .vs-notification-item {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-notification-item {
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-welcome-content {
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-welcome-image {
+    right: auto;
+    left: 0;
+    background-image:
+        linear-gradient(270deg, #702B3B 0%, rgba(112, 43, 59, 0.12) 45%, rgba(112, 43, 59, 0.05) 100%),
+        url("../images/dashboard-welcome.jpg");
+}
+
+html[dir="rtl"] .vs-welcome-btn,
+html[dir="rtl"] .vs-outline-btn,
+html[dir="rtl"] .vs-subscription-btn {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .vs-profile-completion-content {
+    flex-direction: row;
+}
+
+html[dir="rtl"] .vs-profile-completion-info {
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-subscription-heading,
+html[dir="rtl"] .vs-subscription-row {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-subscription-title {
+    flex-direction: row;
+}
+
+html[dir="rtl"] .vs-subscription-decoration {
+    right: auto;
+    left: 12px;
+}
+
+html[dir="rtl"] .vs-logout-modal-card {
+    direction: rtl;
+    text-align: center;
+}
+
+
+/* ==========================================
+   LARGE LAPTOP
+========================================== */
+
+@media (max-width: 1440px) {
+
+    .vs-dashboard-content {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .vs-dashboard-header {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .vs-dashboard-stats {
+        gap: 15px;
+    }
+
+    .vs-stat-card {
+        padding: 20px 15px;
+        gap: 13px;
+    }
+
+    .vs-stat-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .vs-dashboard-bottom-grid {
+        gap: 18px;
+    }
+
+}
+
+
+/* ==========================================
+   IPAD PRO / TABLET LANDSCAPE
+   Sidebar Toggle Active
+========================================== */
+
+@media (max-width: 1024px) {
+
+    :root {
+        --vs-sidebar-width: 275px;
+        --vs-header-height: 85px;
+    }
+
+    /* SIDEBAR */
+
+    .vs-dashboard-sidebar {
+        transform: translateX(-100%);
+        box-shadow: none;
+        z-index: 1500;
+    }
+
+    .vs-dashboard-sidebar.active {
+        transform: translateX(0);
+        box-shadow: 10px 0 35px rgba(0, 0, 0, 0.12);
+    }
+
+    /* RTL SIDEBAR */
+
+    html[dir="rtl"] .vs-dashboard-sidebar {
+        transform: translateX(100%);
+    }
+
+    html[dir="rtl"] .vs-dashboard-sidebar.active {
+        transform: translateX(0);
+    }
+
+    /* MAIN */
+
+    .vs-dashboard-main {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    html[dir="rtl"] .vs-dashboard-main {
+        margin: 0;
+    }
+
+    /* HEADER */
+
+    .vs-dashboard-header {
+        left: 0;
+        right: 0;
+        padding: 0 28px;
+    }
+
+    html[dir="rtl"] .vs-dashboard-header {
+        left: 0;
+        right: 0;
+    }
+
+    /* TOGGLE */
+
+    .vs-sidebar-toggle {
+        display: flex;
+    }
+
+    /* OVERLAY */
+
+    .vs-sidebar-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(24, 12, 16, 0.48);
+        z-index: 1400;
+        display: block;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .vs-sidebar-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* CONTENT */
+
+    .vs-dashboard-content {
+        padding-top: calc(var(--vs-header-height) + 28px);
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+
+    .vs-dashboard-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .vs-dashboard-bottom-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .vs-dashboard-welcome {
+        min-height: 260px;
+        padding: 30px;
+    }
+
+    .vs-welcome-content h2 {
+        font-size: 31px;
+    }
+
+}
+
+
+/* ==========================================
+   IPAD MINI / TABLET PORTRAIT
+========================================== */
+
+@media (max-width: 768px) {
+
+    :root {
+        --vs-header-height: 78px;
+    }
+
+    .vs-dashboard-header {
+        padding: 0 20px;
+        gap: 12px;
+    }
+
+    .vs-header-left {
+        gap: 12px;
+    }
+
+    .vs-header-page-title h1 {
+        font-size: 21px;
+    }
+
+    .vs-header-page-title p {
+        display: none;
+    }
+
+    .vs-header-right {
+        gap: 9px;
+    }
+
+    .vs-header-icon-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .vs-member-avatar {
+        width: 40px;
+        height: 40px;
+    }
+
+    .vs-member-details {
+        display: none;
+    }
+
+    .vs-member-dropdown-icon {
+        display: none;
+    }
+
+    .vs-header-divider {
+        height: 30px;
+        margin: 0 2px;
+    }
+
+    .vs-dashboard-content {
+        padding: calc(var(--vs-header-height) + 24px) 20px 30px;
+    }
+
+    .vs-dashboard-welcome {
+        min-height: 250px;
+        padding: 27px;
+    }
+
+    .vs-welcome-content {
+        max-width: 65%;
+    }
+
+    .vs-welcome-content h2 {
+        font-size: 28px;
+    }
+
+    .vs-welcome-content p {
+        font-size: 12px;
+    }
+
+    .vs-welcome-image {
+        width: 45%;
+    }
+
+    .vs-dashboard-stats {
+        gap: 14px;
+        margin-top: 20px;
+    }
+
+    .vs-stat-card {
+        min-height: 110px;
+        padding: 18px 15px;
+    }
+
+    .vs-stat-info h3 {
+        font-size: 22px;
+    }
+
+    .vs-dashboard-bottom-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 20px;
+    }
+
+    .vs-profile-completion-card,
+    .vs-subscription-card {
+        padding: 23px;
+    }
+
+    html[dir="rtl"] .vs-welcome-content {
+        max-width: 65%;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    :root {
+        --vs-header-height: 72px;
+    }
+
+    .vs-dashboard-header {
+        padding: 0 13px;
+        gap: 8px;
+    }
+
+    .vs-header-left {
+        gap: 9px;
+    }
+
+    .vs-sidebar-toggle {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+
+    .vs-header-page-title h1 {
+        font-size: 17px;
+        white-space: nowrap;
+    }
+
+    .vs-header-right {
+        gap: 6px;
+    }
+
+    .vs-header-icon-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+    }
+
+    .vs-notification-badge {
+        width: 16px;
+        height: 16px;
+        top: -5px;
+        right: -5px;
+        font-size: 9px;
+    }
+
+    .vs-member-avatar {
+        width: 34px;
+        height: 34px;
+    }
+
+    .vs-header-divider {
+        display: none;
+    }
+
+    .vs-notification-dropdown {
+        position: fixed;
+        top: 82px;
+        right: 10px;
+        left: 10px;
+        width: auto;
+        max-width: 370px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    html[dir="rtl"] .vs-notification-dropdown {
+        right: 10px;
+        left: 10px;
+    }
+
+    .vs-member-dropdown {
+        right: 0;
+        width: 225px;
+    }
+
+    html[dir="rtl"] .vs-member-dropdown {
+        right: auto;
+        left: 0;
+    }
+
+    .vs-dashboard-content {
+        padding: calc(var(--vs-header-height) + 18px) 13px 25px;
+    }
+
+    .vs-dashboard-welcome {
+        min-height: 320px;
+        align-items: flex-start;
+        padding: 25px 21px;
+    }
+
+    .vs-welcome-content {
+        max-width: 100%;
+    }
+
+    .vs-welcome-content h2 {
+        font-size: 27px;
+    }
+
+    .vs-welcome-content p {
+        max-width: 100%;
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .vs-welcome-image {
+        width: 100%;
+        opacity: 0.16;
+    }
+
+    .vs-dashboard-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 11px;
+        margin-top: 17px;
+    }
+
+    .vs-stat-card {
+        min-height: 110px;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 9px;
+        padding: 14px;
+    }
+
+    .vs-stat-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .vs-stat-info h3 {
+        font-size: 20px;
+        margin-bottom: 2px;
+    }
+
+    .vs-stat-info p,
+    .vs-stat-info > span {
+        font-size: 11px;
+    }
+
+    .vs-stat-plan .vs-stat-info h3 {
+        font-size: 17px;
+    }
+
+    .vs-profile-completion-card,
+    .vs-subscription-card {
+        padding: 20px 16px;
+    }
+
+    .vs-profile-completion-card > h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .vs-profile-completion-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .vs-profile-progress {
+        width: 120px;
+        height: 120px;
+        align-self: center;
+    }
+
+    .vs-progress-percentage span {
+        font-size: 22px;
+    }
+
+    .vs-profile-completion-info h3 {
+        font-size: 14px;
+    }
+
+    .vs-subscription-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .vs-subscription-title h2 {
+        font-size: 19px;
+    }
+
+    .vs-subscription-row strong {
+        font-size: 11px;
+    }
+
+    .vs-logout-modal-card {
+        padding: 28px 20px;
+    }
+
+    .vs-logout-modal-card h2 {
+        font-size: 22px;
+    }
+
+    html[dir="rtl"] .vs-profile-completion-content {
+        align-items: center;
+    }
+
+    html[dir="rtl"] .vs-profile-completion-info {
+        width: 100%;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 360px) {
+
+    .vs-dashboard-header {
+        padding: 0 9px;
+    }
+
+    .vs-header-page-title h1 {
+        font-size: 15px;
+    }
+
+    .vs-header-right {
+        gap: 4px;
+    }
+
+    .vs-header-icon-btn {
+        width: 32px;
+        height: 32px;
+        font-size: 13px;
+    }
+
+    .vs-sidebar-toggle {
+        width: 33px;
+        height: 33px;
+    }
+
+    .vs-member-avatar {
+        width: 30px;
+        height: 30px;
+    }
+
+    .vs-dashboard-content {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .vs-dashboard-welcome {
+        padding: 22px 17px;
+        min-height: 310px;
+    }
+
+    .vs-welcome-content h2 {
+        font-size: 24px;
+    }
+
+    .vs-welcome-btn {
+        min-height: 42px;
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .vs-stat-card {
+        padding: 11px;
+    }
+
+    .vs-stat-info h3 {
+        font-size: 18px;
+    }
+
+    .vs-stat-info p,
+    .vs-stat-info > span {
+        font-size: 10px;
+    }
+
+    .vs-subscription-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .vs-logout-modal-actions {
+        flex-direction: column;
+    }
+
+}
+
+
+/* ==========================================
+   RTL RESPONSIVE FIXES
+========================================== */
+
+@media (max-width: 1024px) {
+
+    html[dir="rtl"] .vs-dashboard-sidebar {
+        left: auto;
+        right: 0;
+    }
+
+    html[dir="rtl"] .vs-dashboard-header {
+        left: 0;
+        right: 0;
+    }
+
+    html[dir="rtl"] .vs-dashboard-main {
+        margin: 0;
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    html[dir="rtl"] .vs-dashboard-content {
+        text-align: right;
+    }
+
+    html[dir="rtl"] .vs-stat-card {
+        align-items: flex-start;
+        text-align: right;
+    }
+
+    html[dir="rtl"] .vs-subscription-heading {
+        align-items: flex-start;
+    }
+
+    html[dir="rtl"] .vs-subscription-row {
+        flex-direction: row;
+    }
+
+}
+
+/* =========================================
+   RECOMMENDED MATCHES + UPCOMING ACTIVITIES
+   RTL SUPPORT
+========================================= */
+
+html[dir="rtl"] .vs-section-heading {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-view-all i {
+    margin-left: 0;
+    margin-right: 5px;
+    transform: rotate(180deg);
+}
+
+html[dir="rtl"] .vs-view-all:hover i {
+    transform: rotate(180deg) translateX(5px);
+}
+
+html[dir="rtl"] .vs-match-percent {
+    right: auto;
+    left: 13px;
+}
+
+html[dir="rtl"] .vs-match-info,
+html[dir="rtl"] .vs-match-info h3,
+html[dir="rtl"] .vs-match-info p {
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-match-info p i {
+    margin-right: 0;
+    margin-left: 5px;
+}
+
+html[dir="rtl"] .vs-match-details {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-interest-btn {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-interest-btn i {
+    margin-right: 0;
+    margin-left: 6px;
+}
+
+html[dir="rtl"] .vs-activity-item {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-activity-content {
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-activity-time {
+    direction: rtl;
+    display: inline-block;
+}
+
+html[dir="rtl"] .vs-activity-status {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+
+/* =========================================
+   RESPONSIVE - IPAD PRO / TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .vs-recommended-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .vs-match-image {
+        height: 220px;
+    }
+
+    .vs-recommended-section,
+    .vs-upcoming-section {
+        margin-top: 30px;
+    }
+
+    .vs-activities-card {
+        padding: 5px 18px;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE - IPAD MINI / TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+    .vs-section-heading {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .vs-section-heading h2 {
+        font-size: 24px;
+    }
+
+    .vs-section-heading p {
+        font-size: 14px;
+    }
+
+    .vs-recommended-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .vs-match-image {
+        height: 190px;
+    }
+
+    .vs-match-info {
+        padding: 16px;
+    }
+
+    .vs-match-info h3 {
+        font-size: 18px;
+    }
+
+    .vs-match-info p {
+        font-size: 13px;
+    }
+
+    .vs-match-details {
+        font-size: 12px;
+    }
+
+    .vs-interest-btn {
+        font-size: 13px;
+        padding: 11px;
+    }
+
+    .vs-activity-item {
+        gap: 13px;
+        padding: 18px 0;
+    }
+
+    .vs-activity-content h3 {
+        font-size: 15px;
+    }
+
+    .vs-activity-content p {
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .vs-recommended-section,
+    .vs-upcoming-section {
+        margin-top: 28px;
+    }
+
+    .vs-section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .vs-section-heading h2 {
+        font-size: 22px;
+    }
+
+    .vs-view-all {
+        font-size: 13px;
+    }
+
+    .vs-recommended-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .vs-match-image {
+        height: 230px;
+    }
+
+    .vs-match-info {
+        padding: 18px;
+    }
+
+    .vs-match-info h3 {
+        font-size: 20px;
+    }
+
+    .vs-match-details {
+        font-size: 13px;
+    }
+
+    .vs-interest-btn {
+        min-height: 46px;
+    }
+
+    .vs-activities-card {
+        padding: 5px 14px;
+    }
+
+    .vs-activity-item {
+        display: grid;
+        grid-template-columns: 52px minmax(0, 1fr);
+        gap: 12px;
+        align-items: start;
+    }
+
+    .vs-activity-date {
+        width: 52px;
+        height: 58px;
+    }
+
+    .vs-activity-date span {
+        font-size: 20px;
+    }
+
+    .vs-activity-content h3 {
+        font-size: 14px;
+    }
+
+    .vs-activity-content p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .vs-activity-status {
+        grid-column: 2;
+        justify-self: start;
+        margin-top: -5px;
+    }
+
+    html[dir="rtl"] .vs-activity-status {
+        justify-self: start;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE - SMALL MOBILE 360px
+========================================= */
+
+@media (max-width: 360px) {
+
+    .vs-section-heading h2 {
+        font-size: 21px;
+    }
+
+    .vs-match-image {
+        height: 200px;
+    }
+
+    .vs-match-info {
+        padding: 15px;
+    }
+
+    .vs-match-info h3 {
+        font-size: 18px;
+    }
+
+    .vs-match-details {
+        font-size: 12px;
+    }
+
+    .vs-activity-item {
+        grid-template-columns: 46px minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .vs-activity-date {
+        width: 46px;
+        height: 54px;
+    }
+
+    .vs-activity-date span {
+        font-size: 18px;
+    }
+
+    .vs-activity-content h3 {
+        font-size: 13px;
+    }
+
+    .vs-activity-content p {
+        font-size: 12px;
+    }
+
+    .vs-activity-status {
+        font-size: 11px;
+        padding: 6px 9px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   VIVAHASANGAM - MY PROFILE
+   PART 3: RESPONSIVE + RTL
+========================================== */
+
+
+/* ==========================================
+   RTL - RIGHT TO LEFT
+========================================== */
+
+html[dir="rtl"] .vs-dashboard-content {
+    direction: rtl;
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-profile-layout {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-profile-top-info {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-profile-basic-info div {
+    flex-direction: row;
+}
+
+html[dir="rtl"] .vs-profile-basic-info i {
+    text-align: center;
+}
+
+html[dir="rtl"] .vs-profile-page-intro {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-left-section-heading,
+html[dir="rtl"] .vs-info-card-heading,
+html[dir="rtl"] .vs-info-card-heading > div {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-info-card-heading {
+    flex-direction: row;
+}
+
+html[dir="rtl"] .vs-profile-tabs {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-profile-tab {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-profile-checklist div,
+html[dir="rtl"] .vs-profile-tips-list div {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-visibility-content {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-visibility-setting-item {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-document-item {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-profile-modal-header {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-profile-modal-actions {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-profile-form-group {
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-profile-form-group input {
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-visibility-option {
+    direction: rtl;
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-profile-photo-gallery {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-profile-camera-btn {
+    right: auto;
+    left: 0;
+}
+
+
+/* ==========================================
+   RESPONSIVE - 1024px
+   TABLET / IPAD PRO
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .vs-dashboard-content {
+        padding: 25px;
+    }
+
+    .vs-profile-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .vs-profile-left-column {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        gap: 18px;
+    }
+
+    .vs-profile-sidebar-card {
+        grid-row: span 2;
+    }
+
+    .vs-profile-details-area {
+        width: 100%;
+    }
+
+    .vs-profile-tabs {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .vs-profile-tab {
+        font-size: 12px;
+        padding: 13px 7px;
+    }
+
+    .vs-info-grid {
+        column-gap: 22px;
+    }
+
+    .vs-profile-photo-gallery {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+
+/* ==========================================
+   RESPONSIVE - 768px
+   IPAD MINI / TABLET
+========================================== */
+
+@media (max-width: 768px) {
+
+    .vs-dashboard-content {
+        padding: 22px;
+    }
+
+    .vs-profile-page-intro {
+        margin-bottom: 22px;
+    }
+
+    .vs-profile-page-intro h2 {
+        font-size: 29px;
+    }
+
+    .vs-profile-page-intro p {
+        font-size: 14px;
+    }
+
+    .vs-profile-left-column {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .vs-profile-sidebar-card {
+        grid-column: 1 / -1;
+        grid-row: auto;
+    }
+
+    .vs-profile-insights-card,
+    .vs-profile-visibility-card,
+    .vs-profile-tips-card {
+        padding: 18px;
+    }
+
+    .vs-profile-tabs {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 3px;
+        padding: 5px;
+    }
+
+    .vs-profile-tab {
+        flex-direction: column;
+        gap: 6px;
+        padding: 11px 5px;
+        font-size: 11px;
+    }
+
+    .vs-profile-tab i {
+        font-size: 15px;
+    }
+
+    .vs-info-card-heading h3 {
+        font-size: 20px;
+    }
+
+    .vs-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .vs-profile-photo-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .vs-gallery-photo {
+        height: 170px;
+    }
+}
+
+
+/* ==========================================
+   RESPONSIVE - 480px
+   MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .vs-dashboard-content {
+        padding: 18px 14px;
+    }
+
+    .vs-profile-page-intro {
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    .vs-profile-page-intro h2 {
+        font-size: 27px;
+    }
+
+    .vs-profile-page-intro p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .vs-profile-left-column {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .vs-profile-sidebar-card,
+    .vs-profile-insights-card,
+    .vs-profile-visibility-card,
+    .vs-profile-tips-card,
+    .vs-profile-info-card {
+        padding: 17px;
+    }
+
+    .vs-profile-top-info {
+        gap: 13px;
+    }
+
+    .vs-profile-photo-wrapper,
+    .vs-profile-main-photo {
+        width: 90px;
+        height: 90px;
+        min-width: 90px;
+    }
+
+    .vs-profile-photo-wrapper {
+        flex: 0 0 90px;
+    }
+
+    .vs-profile-identity h2 {
+        font-size: 20px;
+    }
+
+    .vs-profile-id {
+        font-size: 11px;
+    }
+
+    .vs-profile-basic-info span {
+        font-size: 12px;
+    }
+
+    .vs-profile-tabs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+        padding: 7px;
+    }
+
+    .vs-profile-tab {
+        flex-direction: row;
+        justify-content: center;
+        padding: 11px 6px;
+        font-size: 12px;
+    }
+
+    .vs-info-card-heading {
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .vs-info-card-heading > div {
+        gap: 8px;
+    }
+
+    .vs-info-card-heading > div > i {
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+    }
+
+    .vs-info-card-heading h3 {
+        font-size: 18px;
+    }
+
+    .vs-info-edit-btn {
+        padding: 7px 9px;
+        font-size: 11px;
+    }
+
+    .vs-info-grid {
+        grid-template-columns: 1fr;
+        row-gap: 17px;
+    }
+
+    .vs-info-item strong {
+        font-size: 13px;
+    }
+
+    .vs-insights-grid {
+        gap: 7px;
+    }
+
+    .vs-insight-item {
+        padding: 12px 4px;
+    }
+
+    .vs-insight-item strong {
+        font-size: 20px;
+    }
+
+    .vs-insight-item span {
+        font-size: 10px;
+    }
+
+    .vs-profile-photo-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .vs-gallery-photo {
+        height: 145px;
+    }
+
+    .vs-document-item {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .vs-document-info {
+        flex-basis: calc(100% - 65px);
+    }
+
+    .vs-profile-form-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .vs-profile-modal-content {
+        padding: 19px;
+    }
+
+    .vs-profile-modal-header h3 {
+        font-size: 21px;
+    }
+
+    .vs-visibility-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+/* ==========================================
+   RESPONSIVE - 360px
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 360px) {
+
+    .vs-dashboard-content {
+        padding: 15px 11px;
+    }
+
+    .vs-profile-page-intro h2 {
+        font-size: 25px;
+    }
+
+    .vs-profile-sidebar-card,
+    .vs-profile-insights-card,
+    .vs-profile-visibility-card,
+    .vs-profile-tips-card,
+    .vs-profile-info-card {
+        padding: 14px;
+    }
+
+    .vs-profile-photo-wrapper,
+    .vs-profile-main-photo {
+        width: 78px;
+        height: 78px;
+        min-width: 78px;
+    }
+
+    .vs-profile-photo-wrapper {
+        flex: 0 0 78px;
+    }
+
+    .vs-profile-identity h2 {
+        font-size: 18px;
+    }
+
+    .vs-profile-tabs {
+        gap: 4px;
+        padding: 5px;
+    }
+
+    .vs-profile-tab {
+        font-size: 11px;
+        padding: 10px 4px;
+    }
+
+    .vs-info-card-heading h3 {
+        font-size: 17px;
+    }
+
+    .vs-info-edit-btn {
+        padding: 6px 8px;
+        font-size: 10px;
+    }
+
+    .vs-insight-item strong {
+        font-size: 18px;
+    }
+
+    .vs-profile-photo-gallery {
+        gap: 8px;
+    }
+
+    .vs-gallery-photo {
+        height: 125px;
+    }
+
+    .vs-profile-modal {
+        padding: 10px;
+    }
+
+    .vs-profile-modal-content {
+        padding: 16px;
+    }
+
+    .vs-profile-modal-actions {
+        flex-wrap: wrap;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   VIVAHASANGAM - BROWSE MATCHES
+   PART 3: RESPONSIVE + RTL
+========================================== */
+
+
+/* ==========================================
+   RTL - RIGHT TO LEFT
+========================================== */
+
+html[dir="rtl"] .vs-browse-content {
+    direction: rtl;
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-browse-intro,
+html[dir="rtl"] .vs-match-toolbar {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-match-search > i {
+    padding-left: 0;
+    padding-right: 14px;
+}
+
+html[dir="rtl"] .vs-match-search input {
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-match-sort {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-browse-main {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-filter-heading,
+html[dir="rtl"] .vs-filter-heading > div {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-filter-group,
+html[dir="rtl"] .vs-filter-checkbox {
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-filter-group select {
+    direction: rtl;
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-filter-range {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-filter-checkbox label {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-verified-badge {
+    left: auto;
+    right: 10px;
+}
+
+html[dir="rtl"] .vs-shortlist-btn {
+    right: auto;
+    left: 9px;
+}
+
+html[dir="rtl"] .vs-match-percentage {
+    right: auto;
+    left: 9px;
+}
+
+html[dir="rtl"] .vs-match-details > div {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-match-actions {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-match-pagination {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-pagination-buttons {
+    direction: rtl;
+}
+
+
+/* ==========================================
+   RESPONSIVE - 1200px
+   SMALL DESKTOP
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .vs-browse-content {
+        padding: 25px 22px;
+    }
+
+    .vs-browse-main {
+        grid-template-columns: 255px minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .vs-match-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .vs-match-image-wrap {
+        height: 165px;
+    }
+
+    .vs-match-toolbar {
+        grid-template-columns: minmax(180px, 1fr) auto;
+    }
+
+    .vs-match-view-toggle {
+        grid-column: 2;
+        justify-self: end;
+    }
+}
+
+
+/* ==========================================
+   RESPONSIVE - 1024px
+   IPAD PRO / TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .vs-browse-content {
+        padding: 24px 22px;
+    }
+
+    .vs-browse-intro h2 {
+        font-size: 30px;
+    }
+
+    .vs-browse-main {
+        grid-template-columns: 235px minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .vs-match-filter-panel {
+        padding: 14px;
+    }
+
+    .vs-match-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+
+    .vs-match-image-wrap {
+        height: 145px;
+    }
+
+    .vs-match-card-content h3 {
+        font-size: 18px;
+    }
+
+    .vs-match-actions {
+        grid-template-columns: 1fr 1.2fr;
+    }
+
+    .vs-shortlist-action {
+        grid-column: 1 / -1;
+    }
+
+    .vs-match-toolbar {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 12px;
+    }
+
+    .vs-match-sort {
+        justify-self: end;
+    }
+
+    .vs-match-view-toggle {
+        grid-column: 1 / -1;
+        justify-self: end;
+    }
+
+    /* RTL sidebar and content alignment */
+    html[dir="rtl"] .vs-browse-main {
+        direction: rtl;
+    }
+}
+
+
+/* ==========================================
+   RESPONSIVE - 768px
+   IPAD MINI
+========================================== */
+
+@media (max-width: 768px) {
+
+    .vs-browse-content {
+        padding: 22px 18px;
+    }
+
+    .vs-browse-intro {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .vs-browse-intro h2 {
+        font-size: 28px;
+    }
+
+    .vs-browse-intro p {
+        font-size: 14px;
+    }
+
+    .vs-match-count {
+        padding: 11px 16px;
+    }
+
+    .vs-match-toolbar {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .vs-match-search {
+        width: 100%;
+    }
+
+    .vs-match-sort {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .vs-match-sort select {
+        flex: 1;
+        width: auto;
+    }
+
+    .vs-match-view-toggle {
+        grid-column: auto;
+        justify-self: end;
+    }
+
+    .vs-browse-main {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .vs-match-filter-panel {
+        width: 100%;
+        padding: 17px;
+    }
+
+    .vs-filter-group {
+        margin-bottom: 13px;
+    }
+
+    .vs-match-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .vs-match-image-wrap {
+        height: 160px;
+    }
+
+    .vs-match-card-content h3 {
+        font-size: 18px;
+    }
+
+    .vs-match-actions {
+        grid-template-columns: 1fr 1.2fr;
+    }
+
+    .vs-shortlist-action {
+        grid-column: 1 / -1;
+    }
+
+    .vs-match-grid.list-view .vs-match-card {
+        grid-template-columns: 180px minmax(0, 1fr);
+    }
+
+    .vs-match-grid.list-view .vs-match-image-wrap {
+        height: 100%;
+        min-height: 180px;
+    }
+}
+
+
+/* ==========================================
+   RESPONSIVE - 480px
+   MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .vs-browse-content {
+        padding: 18px 13px;
+    }
+
+    .vs-browse-intro {
+        margin-bottom: 17px;
+    }
+
+    .vs-browse-intro h2 {
+        font-size: 26px;
+    }
+
+    .vs-browse-intro p {
+        font-size: 13px;
+    }
+
+    .vs-match-count {
+        padding: 10px 14px;
+    }
+
+    .vs-match-count strong {
+        font-size: 13px;
+    }
+
+    .vs-match-toolbar {
+        padding: 10px;
+        gap: 11px;
+    }
+
+    .vs-match-search {
+        height: 42px;
+    }
+
+    .vs-match-search input {
+        font-size: 11px;
+    }
+
+    .vs-match-sort {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .vs-match-sort select {
+        width: 100%;
+        height: 40px;
+    }
+
+    .vs-match-view-toggle button {
+        width: 39px;
+        height: 39px;
+    }
+
+    .vs-match-filter-panel {
+        padding: 14px;
+    }
+
+    .vs-filter-heading h3 {
+        font-size: 19px;
+    }
+
+    .vs-browse-main {
+        gap: 14px;
+    }
+
+    .vs-match-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .vs-match-card {
+        display: grid;
+        grid-template-columns: 125px minmax(0, 1fr);
+        align-items: stretch;
+        gap: 10px;
+        padding: 7px;
+    }
+
+    .vs-match-image-wrap {
+        height: 100%;
+        min-height: 185px;
+    }
+
+    .vs-match-card-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 6px 2px;
+    }
+
+    .vs-match-card-content h3 {
+        font-size: 17px;
+    }
+
+    .vs-match-basic {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .vs-match-details {
+        gap: 8px;
+        margin-bottom: 10px;
+    }
+
+    .vs-match-details > div {
+        gap: 6px;
+    }
+
+    .vs-match-details i {
+        font-size: 12px;
+    }
+
+    .vs-match-details span {
+        font-size: 10px;
+    }
+
+    .vs-match-percentage {
+        right: 5px;
+        bottom: 6px;
+        padding: 5px 7px;
+        font-size: 9px;
+    }
+
+    .vs-verified-badge {
+        top: 6px;
+        left: 5px;
+        padding: 5px 6px;
+        font-size: 9px;
+    }
+
+    .vs-shortlist-btn {
+        top: 6px;
+        right: 5px;
+        width: 27px;
+        height: 27px;
+        font-size: 13px;
+    }
+
+    .vs-match-actions {
+        grid-template-columns: 1fr;
+        gap: 6px;
+        margin-top: auto;
+        padding-top: 9px;
+    }
+
+    .vs-match-actions button {
+        min-height: 31px;
+        font-size: 10px;
+    }
+
+    .vs-shortlist-action {
+        grid-column: auto;
+    }
+
+    /* List view on mobile */
+    .vs-match-grid.list-view .vs-match-card {
+        grid-template-columns: 125px minmax(0, 1fr);
+    }
+
+    .vs-match-grid.list-view .vs-match-image-wrap {
+        height: 100%;
+        min-height: 185px;
+    }
+
+    .vs-match-grid.list-view .vs-match-details {
+        grid-template-columns: 1fr;
+    }
+
+    .vs-match-pagination {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .vs-pagination-buttons {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .vs-pagination-buttons button {
+        min-width: 32px;
+        height: 34px;
+        padding: 0 8px;
+        font-size: 11px;
+    }
+
+    /* RTL mobile alignment */
+    html[dir="rtl"] .vs-match-card {
+        direction: rtl;
+    }
+
+    html[dir="rtl"] .vs-verified-badge {
+        left: auto;
+        right: 5px;
+    }
+
+    html[dir="rtl"] .vs-shortlist-btn {
+        right: auto;
+        left: 5px;
+    }
+
+    html[dir="rtl"] .vs-match-percentage {
+        right: auto;
+        left: 5px;
+    }
+}
+
+
+/* ==========================================
+   RESPONSIVE - 360px
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 360px) {
+
+    .vs-browse-content {
+        padding: 15px 10px;
+    }
+
+    .vs-browse-intro h2 {
+        font-size: 24px;
+    }
+
+    .vs-browse-intro p {
+        font-size: 12px;
+    }
+
+    .vs-match-count {
+        gap: 8px;
+        padding: 9px 12px;
+    }
+
+    .vs-match-count strong {
+        font-size: 12px;
+    }
+
+    .vs-match-card {
+        grid-template-columns: 105px minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    .vs-match-image-wrap {
+        min-height: 175px;
+    }
+
+    .vs-match-card-content h3 {
+        font-size: 16px;
+    }
+
+    .vs-match-basic {
+        font-size: 10px;
+    }
+
+    .vs-match-details span {
+        font-size: 9px;
+    }
+
+    .vs-match-actions button {
+        font-size: 9px;
+        padding: 6px 3px;
+    }
+
+    .vs-match-filter-panel {
+        padding: 12px;
+    }
+
+    .vs-filter-heading h3 {
+        font-size: 18px;
+    }
+
+    .vs-filter-range {
+        gap: 5px;
+    }
+
+    .vs-filter-range select,
+    .vs-filter-group select {
+        font-size: 11px;
+        padding: 0 7px;
+    }
+
+    .vs-match-grid.list-view .vs-match-card {
+        grid-template-columns: 105px minmax(0, 1fr);
+    }
+
+    .vs-match-grid.list-view .vs-match-image-wrap {
+        min-height: 175px;
+    }
+
+    .vs-pagination-buttons button {
+        min-width: 29px;
+        height: 31px;
+        padding: 0 6px;
+        font-size: 10px;
+    }
+}
+
+
+/* ==========================================
+   PREVENT HORIZONTAL OVERFLOW
+========================================== */
+
+.vs-browse-content,
+.vs-browse-main,
+.vs-match-results,
+.vs-match-grid {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.vs-match-card img {
+    max-width: 100%;
+}
+
+
+/* ==========================================
+   RTL MOBILE SEARCH AND ACTIONS
+========================================== */
+
+html[dir="rtl"] .vs-match-grid.list-view .vs-match-card,
+html[dir="rtl"] .vs-match-card {
+    direction: rtl;
+}
+
+html[dir="rtl"] .vs-match-search button {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   INTERESTS & REQUESTS
+   PART 3 - RESPONSIVE + RTL
+========================================== */
+
+
+/* ==========================================
+   LARGE LAPTOP - 1200px
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .vs-interest-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .vs-interest-card {
+        gap: 15px;
+    }
+
+    .vs-interest-photo {
+        width: 95px;
+        height: 105px;
+        flex-basis: 95px;
+    }
+
+    .vs-interest-meta {
+        gap: 7px 12px;
+    }
+
+}
+
+
+/* ==========================================
+   IPAD PRO - 1024px
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .vs-interests-intro h1 {
+        font-size: 31px;
+    }
+
+    .vs-interests-section {
+        padding: 22px;
+    }
+
+    .vs-interest-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .vs-interest-profile {
+        width: 100%;
+    }
+
+    .vs-interest-card-right {
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 13px;
+        border-top: 1px solid var(--vs-interest-border);
+    }
+
+    .vs-interest-actions {
+        justify-content: flex-end;
+    }
+
+    html.dark-mode .vs-interest-card-right {
+        border-color: #62404A;
+    }
+
+}
+
+
+/* ==========================================
+   IPAD MINI - 768px
+========================================== */
+
+@media (max-width: 768px) {
+
+    .vs-interests-intro {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 17px;
+    }
+
+    .vs-interests-total {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .vs-interest-summary {
+        gap: 12px;
+    }
+
+    .vs-interest-summary-card {
+        min-height: 95px;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .vs-interest-summary-icon {
+        width: 43px;
+        height: 43px;
+        flex-basis: 43px;
+        font-size: 17px;
+    }
+
+    .vs-interest-summary-card span {
+        font-size: 12px;
+    }
+
+    .vs-interest-summary-card h3 {
+        font-size: 25px;
+    }
+
+    .vs-interests-section {
+        padding: 19px;
+    }
+
+    .vs-interest-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .vs-interest-search {
+        max-width: 100%;
+    }
+
+    .vs-interest-filter {
+        width: 100%;
+    }
+
+    .vs-interest-filter select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .vs-interest-tabs {
+        gap: 3px;
+    }
+
+    .vs-interest-tab {
+        padding: 12px 11px;
+        font-size: 13px;
+    }
+
+    .vs-interest-photo {
+        width: 90px;
+        height: 100px;
+        flex-basis: 90px;
+    }
+
+    .vs-interest-name-row h3 {
+        font-size: 19px;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE - 480px
+========================================== */
+
+@media (max-width: 480px) {
+
+    .vs-interests-content {
+        padding-bottom: 25px;
+    }
+
+    .vs-interests-intro {
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .vs-interests-intro h1 {
+        font-size: 28px;
+    }
+
+    .vs-interests-intro-text p {
+        font-size: 14px;
+    }
+
+    .vs-interests-eyebrow {
+        font-size: 12px;
+    }
+
+    .vs-interests-total {
+        max-width: 100%;
+        padding: 13px 16px;
+    }
+
+    .vs-interest-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .vs-interest-summary-card {
+        min-height: 85px;
+        padding: 12px 10px;
+        gap: 9px;
+    }
+
+    .vs-interest-summary-icon {
+        width: 37px;
+        height: 37px;
+        flex-basis: 37px;
+        border-radius: 9px;
+        font-size: 15px;
+    }
+
+    .vs-interest-summary-card span {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .vs-interest-summary-card h3 {
+        font-size: 23px;
+    }
+
+    .vs-interests-section {
+        padding: 15px 12px;
+        border-radius: 11px;
+    }
+
+    .vs-interests-section-header h2 {
+        font-size: 22px;
+    }
+
+    .vs-interests-section-header p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .vs-interest-tabs {
+        margin-right: -2px;
+        margin-left: -2px;
+        padding-bottom: 2px;
+    }
+
+    .vs-interest-tab {
+        gap: 6px;
+        padding: 11px 10px;
+        font-size: 12px;
+    }
+
+    .vs-tab-count {
+        min-width: 20px;
+        height: 20px;
+        font-size: 11px;
+    }
+
+    .vs-interest-toolbar {
+        gap: 10px;
+        margin-bottom: 17px;
+    }
+
+    .vs-interest-filter {
+        gap: 7px;
+    }
+
+    .vs-interest-filter select {
+        height: 42px;
+        padding-right: 25px;
+        padding-left: 9px;
+        font-size: 11px;
+    }
+
+    .vs-interest-search {
+        height: 42px;
+    }
+
+    .vs-interest-search input {
+        font-size: 12px;
+    }
+
+    .vs-interest-list {
+        gap: 12px;
+    }
+
+    .vs-interest-card {
+        padding: 13px;
+        gap: 13px;
+        border-radius: 9px;
+    }
+
+    .vs-interest-profile {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .vs-interest-photo {
+        width: 78px;
+        height: 90px;
+        flex-basis: 78px;
+        border-radius: 7px;
+    }
+
+    .vs-interest-name-row {
+        gap: 5px;
+        margin-bottom: 4px;
+    }
+
+    .vs-interest-name-row h3 {
+        font-size: 18px;
+    }
+
+    .vs-interest-verified {
+        font-size: 10px;
+    }
+
+    .vs-interest-profile-id {
+        font-size: 11px;
+        margin-bottom: 8px;
+    }
+
+    .vs-interest-meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+        margin-bottom: 8px;
+    }
+
+    .vs-interest-meta span {
+        font-size: 11px;
+    }
+
+    .vs-interest-date {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .vs-interest-card-right {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+        padding-top: 12px;
+    }
+
+    .vs-interest-actions {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 7px;
+    }
+
+    .vs-interest-actions button {
+        min-height: 34px;
+        padding: 7px 10px;
+        font-size: 11px;
+    }
+
+    .vs-interest-status {
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+
+    .vs-interest-modal-box {
+        max-width: 100%;
+        padding: 32px 20px 23px;
+    }
+
+    .vs-interest-modal-box h3 {
+        font-size: 23px;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE - 360px
+========================================== */
+
+@media (max-width: 360px) {
+
+    .vs-interests-intro h1 {
+        font-size: 26px;
+    }
+
+    .vs-interest-summary {
+        gap: 8px;
+    }
+
+    .vs-interest-summary-card {
+        padding: 10px 8px;
+        gap: 7px;
+    }
+
+    .vs-interest-summary-icon {
+        width: 33px;
+        height: 33px;
+        flex-basis: 33px;
+        font-size: 14px;
+    }
+
+    .vs-interest-summary-card span {
+        font-size: 10px;
+    }
+
+    .vs-interest-summary-card h3 {
+        font-size: 21px;
+    }
+
+    .vs-interests-section {
+        padding: 13px 9px;
+    }
+
+    .vs-interest-tab {
+        padding: 10px 8px;
+        font-size: 11px;
+    }
+
+    .vs-interest-filter {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .vs-interest-filter select {
+        width: 100%;
+    }
+
+    .vs-interest-photo {
+        width: 68px;
+        height: 80px;
+        flex-basis: 68px;
+    }
+
+    .vs-interest-name-row h3 {
+        font-size: 16px;
+    }
+
+    .vs-interest-verified {
+        font-size: 9px;
+    }
+
+    .vs-interest-meta span {
+        font-size: 10px;
+    }
+
+    .vs-interest-actions button {
+        padding: 7px 8px;
+        font-size: 10px;
+    }
+
+    .vs-interest-modal-actions {
+        flex-direction: column;
+    }
+
+    .vs-interest-modal-actions button {
+        width: 100%;
+    }
+
+}
+
+
+/* ==========================================
+   RTL RESPONSIVE ADJUSTMENTS
+========================================== */
+
+@media (max-width: 768px) {
+
+    html[dir="rtl"] .vs-interest-card-right {
+        align-items: flex-start;
+    }
+
+    html[dir="rtl"] .vs-interest-actions {
+        justify-content: flex-start;
+    }
+
+    html[dir="rtl"] .vs-interest-meta {
+        align-items: flex-start;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    html[dir="rtl"] .vs-interest-profile {
+        flex-direction: row;
+    }
+
+    html[dir="rtl"] .vs-interest-card-right {
+        align-items: flex-start;
+    }
+
+    html[dir="rtl"] .vs-interest-filter {
+        flex-direction: row;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   SUBSCRIPTION PLAN - RESPONSIVE
+========================================= */
+
+/* TABLET LANDSCAPE */
+@media (max-width: 1024px) {
+
+    .vs-subscription-content {
+        width: 100%;
+        padding: 22px 20px 30px;
+        box-sizing: border-box;
+    }
+
+    .vs-subscription-overview,
+    .vs-subscription-bottom {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .vs-plan-usage-card {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .vs-usage-heading {
+        grid-column: 1 / -1;
+    }
+
+    .vs-membership-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 13px;
+    }
+
+    .vs-membership-card {
+        padding: 20px 14px;
+    }
+
+    .vs-membership-plan-heading h3 {
+        font-size: 22px;
+    }
+
+    .vs-membership-price {
+        font-size: 32px;
+    }
+
+    .vs-membership-features li {
+        font-size: 12px;
+    }
+
+    .vs-subscription-support-card {
+        grid-column: auto;
+    }
+}
+
+/* TABLET PORTRAIT */
+@media (max-width: 768px) {
+
+    .vs-subscription-content {
+        padding: 20px 16px 28px;
+    }
+
+    .vs-subscription-heading h1 {
+        font-size: 28px;
+    }
+
+    .vs-current-plan-card {
+        padding: 22px 18px;
+    }
+
+    .vs-current-plan-details {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .vs-current-plan-actions {
+        padding-right: 0;
+        flex-wrap: wrap;
+    }
+
+    .vs-auto-renewal {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        margin-left: auto;
+        justify-content: flex-end;
+    }
+
+    .vs-plan-usage-card {
+        grid-template-columns: 1fr;
+    }
+
+    .vs-usage-heading {
+        grid-column: auto;
+    }
+
+    .vs-membership-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .vs-membership-card {
+        padding: 22px 16px;
+    }
+
+    .vs-premium-benefits-card {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .vs-premium-heading {
+        grid-column: 1 / -1;
+    }
+
+    .vs-subscription-bottom {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+
+    .vs-subscription-content {
+        padding: 17px 12px 25px;
+    }
+
+    .vs-subscription-breadcrumb {
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .vs-subscription-heading {
+        align-items: flex-start;
+        gap: 9px;
+    }
+
+    .vs-subscription-heading h1 {
+        font-size: 25px;
+    }
+
+    .vs-subscription-heading p {
+        font-size: 13px;
+    }
+
+    .vs-subscription-title-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 23px;
+    }
+
+    .vs-current-plan-card {
+        padding: 19px 15px;
+        gap: 17px;
+    }
+
+    .vs-current-plan-main {
+        gap: 12px;
+    }
+
+    .vs-crown-circle {
+        width: 62px;
+        height: 62px;
+        font-size: 26px;
+    }
+
+    .vs-current-plan-info h2 {
+        font-size: 19px;
+    }
+
+    .vs-current-plan-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px 8px;
+    }
+
+    .vs-plan-detail-item {
+        gap: 7px;
+    }
+
+    .vs-plan-detail-item span {
+        font-size: 10px;
+    }
+
+    .vs-plan-detail-item strong {
+        font-size: 11px;
+    }
+
+    .vs-current-plan-actions {
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .vs-manage-plan-btn,
+    .vs-upgrade-plan-btn {
+        width: 100%;
+    }
+
+    .vs-auto-renewal {
+        margin: 0;
+        padding-top: 12px;
+        border-top: 1px solid rgba(255,255,255,0.2);
+        justify-content: flex-end;
+    }
+
+    .vs-membership-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .vs-membership-card {
+        padding: 22px 19px;
+    }
+
+    .vs-membership-plan-heading h3 {
+        font-size: 24px;
+    }
+
+    .vs-membership-price {
+        font-size: 37px;
+    }
+
+    .vs-membership-features li {
+        font-size: 13px;
+    }
+
+    .vs-section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .vs-section-title h2 {
+        font-size: 20px;
+    }
+
+    .vs-section-heading > p {
+        text-align: left;
+    }
+
+    .vs-payment-history-card {
+        padding: 12px;
+    }
+
+    .vs-payment-table-wrapper {
+        overflow-x: auto;
+    }
+
+    .vs-payment-table {
+        min-width: 650px;
+    }
+
+    .vs-premium-benefits-card {
+        grid-template-columns: 1fr;
+        padding: 17px;
+    }
+
+    .vs-premium-heading {
+        grid-column: auto;
+    }
+
+    .vs-subscription-support-card {
+        padding: 19px 16px;
+    }
+
+    .vs-contact-support-btn {
+        width: 100%;
+    }
+
+    .vs-subscription-modal {
+        padding: 13px;
+    }
+
+    .vs-subscription-modal-box {
+        padding: 27px 17px 21px;
+    }
+
+    .vs-modal-actions {
+        gap: 8px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 360px) {
+
+    .vs-subscription-content {
+        padding: 15px 10px 22px;
+    }
+
+    .vs-subscription-heading h1 {
+        font-size: 23px;
+    }
+
+    .vs-subscription-heading p {
+        font-size: 12px;
+    }
+
+    .vs-current-plan-card {
+        padding: 17px 12px;
+    }
+
+    .vs-current-plan-info h2 {
+        font-size: 17px;
+    }
+
+    .vs-crown-circle {
+        width: 55px;
+        height: 55px;
+        font-size: 23px;
+    }
+
+    .vs-plan-detail-item {
+        gap: 5px;
+    }
+
+    .vs-plan-detail-item > i {
+        font-size: 14px;
+    }
+
+    .vs-plan-detail-item strong {
+        font-size: 10px;
+    }
+
+    .vs-membership-card {
+        padding: 19px 15px;
+    }
+
+    .vs-membership-plan-heading h3 {
+        font-size: 22px;
+    }
+
+    .vs-membership-price {
+        font-size: 34px;
+    }
+
+    .vs-subscription-modal-box {
+        padding: 24px 13px 18px;
+    }
+
+    .vs-modal-cancel-btn,
+    .vs-modal-confirm-btn {
+        padding: 9px 8px;
+        font-size: 11px;
+    }
+}
+
+/* RTL RESPONSIVE */
+html[dir="rtl"] .vs-subscription-content {
+    direction: rtl;
+    text-align: right;
+}
+
+html[dir="rtl"] .vs-payment-table {
+    text-align: right;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .vs-payment-table th:last-child,
+    .vs-payment-table td:last-child {
+        width: 105px;
+    }
+
+    .vs-download-invoice {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 480px) {
+
+    html[dir="rtl"] .vs-section-heading > p {
+        text-align: right;
+    }
+
+    html[dir="rtl"] .vs-auto-renewal {
+        margin-left: 0;
+        margin-right: 0;
+        justify-content: flex-start;
+    }
+
+    html[dir="rtl"] .vs-support-decoration {
+        right: auto;
+        left: 10px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   IPAD MINI - RECOMMENDED MATCHES
+===================================== */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .vs-recommended-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .vs-recommended-grid .vs-match-card:nth-child(3) {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc(50% - 12.5px);
+    }
+
+}
+
+
+
+
+
+
+
+/* =========================================
+   IPAD MINI - MEMBERSHIP PLAN CARD ALIGNMENT
+========================================= */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .vs-membership-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .vs-membership-grid .vs-membership-card:nth-child(3) {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc(50% - 12.5px);
+    }
+
+}
