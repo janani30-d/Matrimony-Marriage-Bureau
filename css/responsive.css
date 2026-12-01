@@ -7173,7 +7173,7 @@ html[dir="rtl"] .vs-home2-cta-trust {
 
     .vs-about-hero-section {
         min-height: auto;
-        padding: 65px 0;
+        padding: 38px 0 65px;
     }
 
     .vs-about-hero-container {
@@ -7204,7 +7204,7 @@ html[dir="rtl"] .vs-home2-cta-trust {
 @media (max-width: 768px) {
 
     .vs-about-hero-section {
-        padding: 55px 0;
+        padding: 30px 0 55px;
     }
 
     .vs-about-hero-container {
@@ -7239,7 +7239,11 @@ html[dir="rtl"] .vs-home2-cta-trust {
 @media (max-width: 480px) {
 
     .vs-about-hero-section {
-        padding: 45px 0;
+        padding: 22px 0 45px;
+    }
+
+    .vs-about-breadcrumb {
+        margin-bottom: 16px;
     }
 
     .vs-about-hero-container {
@@ -8988,7 +8992,7 @@ html[dir="rtl"] .vs-about-cta-note {
 @media (max-width: 1024px) {
 
     .vs-search-hero {
-        padding: 55px 4% 65px;
+        padding: 38px 4% 65px;
     }
 
     .vs-search-hero-container {
@@ -8998,7 +9002,7 @@ html[dir="rtl"] .vs-about-cta-note {
     }
 
     .vs-search-breadcrumb {
-        margin-bottom: 35px;
+        margin-bottom: 24px;
     }
 
     .vs-search-hero-title {
@@ -9033,7 +9037,7 @@ html[dir="rtl"] .vs-about-cta-note {
 @media (max-width: 768px) {
 
     .vs-search-hero {
-        padding: 45px 5% 55px;
+        padding: 30px 5% 55px;
     }
 
     .vs-search-hero-container {
@@ -9048,7 +9052,7 @@ html[dir="rtl"] .vs-about-cta-note {
 
     .vs-search-breadcrumb {
         justify-content: center;
-        margin-bottom: 30px;
+        margin-bottom: 20px;
     }
 
     .vs-search-hero-title {
@@ -9099,7 +9103,7 @@ html[dir="rtl"] .vs-about-cta-note {
 @media (max-width: 576px) {
 
     .vs-search-hero {
-        padding: 35px 5% 45px;
+        padding: 22px 5% 45px;
     }
 
     .vs-search-hero-container {
@@ -9108,7 +9112,7 @@ html[dir="rtl"] .vs-about-cta-note {
 
     .vs-search-breadcrumb {
         gap: 9px;
-        margin-bottom: 25px;
+        margin-bottom: 16px;
         font-size: 14px;
     }
 
@@ -9182,7 +9186,7 @@ html[dir="rtl"] .vs-about-cta-note {
 @media (max-width: 380px) {
 
     .vs-search-hero {
-        padding: 30px 16px 40px;
+        padding: 18px 16px 40px;
     }
 
     .vs-search-hero-title h1 {
@@ -10912,7 +10916,7 @@ html[dir="rtl"] .vs-search-cta-floating-badge div {
 @media (max-width: 1024px) {
 
     .vs-membership-hero {
-        padding: 55px 5% 105px;
+        padding: 38px 5% 105px;
     }
 
     .vs-membership-hero-container {
@@ -10956,7 +10960,7 @@ html[dir="rtl"] .vs-search-cta-floating-badge div {
 @media (max-width: 768px) {
 
     .vs-membership-hero {
-        padding: 45px 6% 105px;
+        padding: 30px 6% 105px;
     }
 
     .vs-membership-hero-container {
@@ -10972,7 +10976,7 @@ html[dir="rtl"] .vs-search-cta-floating-badge div {
     }
 
     .vs-membership-breadcrumb {
-        margin-bottom: 25px;
+        margin-bottom: 18px;
     }
 
     .vs-membership-hero-divider {
@@ -11011,7 +11015,7 @@ html[dir="rtl"] .vs-search-cta-floating-badge div {
 @media (max-width: 480px) {
 
     .vs-membership-hero {
-        padding: 35px 5% 95px;
+        padding: 22px 5% 95px;
     }
 
     .vs-membership-hero-container {
@@ -11020,7 +11024,8 @@ html[dir="rtl"] .vs-search-cta-floating-badge div {
 
     .vs-membership-breadcrumb {
         gap: 10px;
-        padding: 11px 16px;
+        padding: 0;
+        margin-bottom: 14px;
         font-size: 13px;
     }
 
@@ -12124,7 +12129,7 @@ html[dir="rtl"] .vs-membership-faq-toggle {
    RESPONSIVE - IPAD PRO (1024px)
 ========================================== */
 
-@media (max-width: 1024px) {
+@media (max-width: 1200px) {
 
     .vs-premium-success-section {
         padding: 85px 4%;
@@ -12286,7 +12291,7 @@ html[dir="rtl"] .vs-membership-faq-toggle {
 
     .vs-premium-success-image-caption {
         font-size: 17px;
-        bottom: 28px;
+        bottom: 52px;
     }
 
     .vs-premium-success-decoration {
@@ -12938,7 +12943,7 @@ html[dir="rtl"] .vs-membership-final-cta-decoration {
 @media (max-width: 1024px) {
 
     .vs-contact-hero {
-        padding: 30px 4% 65px;
+        padding: 38px 4% 65px;
     }
 
     .vs-contact-hero-container {
@@ -12947,8 +12952,12 @@ html[dir="rtl"] .vs-membership-final-cta-decoration {
         min-height: 500px;
     }
 
+    .vs-contact-hero-content {
+        padding-top: 0;
+    }
+
     .vs-contact-breadcrumb {
-        margin-bottom: 45px;
+        margin-bottom: 26px;
     }
 
     .vs-contact-hero-heading h1 {
@@ -12981,7 +12990,7 @@ html[dir="rtl"] .vs-membership-final-cta-decoration {
 @media (max-width: 767px) {
 
     .vs-contact-hero {
-        padding: 25px 5% 55px;
+        padding: 30px 5% 55px;
     }
 
     .vs-contact-hero-container {
@@ -12995,7 +13004,7 @@ html[dir="rtl"] .vs-membership-final-cta-decoration {
     }
 
     .vs-contact-breadcrumb {
-        margin-bottom: 38px;
+        margin-bottom: 20px;
         font-size: 14px;
     }
 
@@ -14896,6 +14905,7 @@ html[dir="rtl"] .vs-login-page {
 }
 
 html[dir="rtl"] .vs-login-topbar {
+    direction: ltr;
     justify-content: flex-start;
 }
 
@@ -15164,6 +15174,7 @@ html[dir="rtl"] .vs-register-page {
 }
 
 html[dir="rtl"] .vs-register-topbar {
+    direction: ltr;
     justify-content: flex-start;
 }
 
@@ -15635,9 +15646,9 @@ html[dir="rtl"] .vs-home-about-flower {
         padding-top: 0;
     }
 
-    /* Prevent content from going underneath header */
+    /* Keep page content below the fixed header */
     .vs-header + * {
-        margin-top: 0;
+        margin-top: 85px !important;
     }
 
 }

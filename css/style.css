@@ -8612,6 +8612,38 @@ html.dark-mode .vs-home2-cta-trust i {
     max-width: 590px;
 }
 
+.vs-about-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.vs-about-breadcrumb a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #75676A;
+    text-decoration: none;
+}
+
+.vs-about-breadcrumb a i {
+    color: #702B3B;
+    font-size: 16px;
+}
+
+.vs-about-breadcrumb > i {
+    color: #D6B477;
+    font-size: 12px;
+}
+
+.vs-about-breadcrumb span {
+    color: #702B3B;
+}
+
 .vs-about-hero-label {
     display: inline-flex;
     align-items: center;
@@ -8772,6 +8804,19 @@ html.dark-mode .vs-home2-cta-trust i {
 
 html.dark-mode .vs-about-hero-section {
     background: #1C1015;
+}
+
+html.dark-mode .vs-about-breadcrumb a {
+    color: #D8C2C5;
+}
+
+html.dark-mode .vs-about-breadcrumb a i,
+html.dark-mode .vs-about-breadcrumb span {
+    color: #D6B477;
+}
+
+html.dark-mode .vs-about-breadcrumb > i {
+    color: #D6B477;
 }
 
 html.dark-mode .vs-about-hero-label {
@@ -12971,10 +13016,10 @@ html.dark-mode .vs-search-cta-decoration {
     display: inline-flex;
     align-items: center;
     gap: 15px;
-    padding: 13px 22px;
+    padding: 0;
     margin-bottom: 28px;
-    background: #EBD9D0;
-    border-radius: 50px;
+    background: transparent;
+    border-radius: 0;
     font-family: 'Poppins', sans-serif;
     font-size: 15px;
     font-weight: 500;
@@ -14999,21 +15044,31 @@ html.dark-mode .vs-membership-faq-answer p {
 .vs-premium-success-image-caption {
     position: absolute;
     z-index: 2;
-    left: 15px;
-    right: 15px;
-    bottom: 35px;
-    display: flex;
+    left: 0;
+    right: 0;
+    bottom: 75px;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
     align-items: center;
     justify-content: center;
     gap: 12px;
+    padding: 0 22px;
+    box-sizing: border-box;
     color: #FFFFFF;
     font-family: 'Playfair Display', serif;
-    font-size: 19px;
+    font-size: clamp(15px, 1.4vw, 19px);
     font-weight: 600;
     text-align: center;
 }
 
+.vs-premium-success-image-caption span {
+    min-width: 0;
+    line-height: 1.35;
+    overflow-wrap: break-word;
+}
+
 .vs-premium-success-image-caption i {
+    flex-shrink: 0;
     color: #D6B477;
     font-size: 20px;
 }
@@ -15785,6 +15840,9 @@ html.dark-mode .vs-membership-final-cta-secondary:hover {
 }
 
 .vs-contact-breadcrumb a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     color: #75676A;
     text-decoration: none;
     transition: color 0.3s ease;
@@ -15797,6 +15855,11 @@ html.dark-mode .vs-membership-final-cta-secondary:hover {
 .vs-contact-breadcrumb i {
     color: #D6B477;
     font-size: 12px;
+}
+
+.vs-contact-breadcrumb a i {
+    color: #702B3B;
+    font-size: 16px;
 }
 
 .vs-contact-breadcrumb span {
@@ -18436,7 +18499,7 @@ html.dark-mode .vs-social-google {
 }
 
 .vs-login-card {
-    margin-top: 40px !important;
+    margin-top: 0 !important;
 }
 
 
@@ -19526,10 +19589,16 @@ html.dark-mode .vs-social-btn:hover {
 }
 
 /* SOCIAL ICONS */
-html.dark-mode .vs-social-facebook i,
-html.dark-mode .vs-social-apple i,
 html.dark-mode .vs-social-google i {
     color: #D6B477 !important;
+}
+
+html.dark-mode .vs-social-facebook i {
+    color: #1877F2 !important;
+}
+
+html.dark-mode .vs-social-apple i {
+    color: #FFFFFF !important;
 }
 
 /* REGISTER LINK */
