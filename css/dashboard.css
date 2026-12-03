@@ -6293,8 +6293,9 @@ html[dir="rtl"] .vs-support-decoration {
 
 html[dir="rtl"] .vs-popular-badge {
     right: auto;
-    left: 0;
-    border-radius: 6px 6px 6px 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 6px;
 }
 
 html[dir="rtl"] .vs-selected-plan-summary,

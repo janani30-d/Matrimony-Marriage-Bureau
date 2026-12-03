@@ -16803,7 +16803,7 @@ html.dark-mode .vs-contact-info-notice p {
     width: 100%;
     min-height: 140px;
     display: flex;
-    align-items: flex-start;
+    align-items: stretch;
     gap: 15px;
     padding: 18px;
     border: 1.5px solid #D98C80;
@@ -16823,6 +16823,7 @@ html.dark-mode .vs-contact-info-notice p {
 .vs-contact-form-textarea textarea {
     width: 100%;
     min-height: 105px;
+    align-self: stretch;
     resize: vertical;
     border: none;
     outline: none;
