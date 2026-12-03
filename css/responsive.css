@@ -15422,6 +15422,34 @@ html[dir="rtl"] .vs-home-about-flower {
     }
 }
 
+/* Give Gold more room in the iPad Mini comparison table. */
+@media (min-width: 600px) and (max-width: 800px) {
+    .vs-membership-comparison-table thead th:first-child,
+    .vs-membership-comparison-table tbody td:first-child {
+        width: 27%;
+    }
+
+    .vs-membership-comparison-table thead th:not(:first-child),
+    .vs-membership-comparison-table tbody td:not(:first-child) {
+        width: 19%;
+    }
+
+    .vs-membership-comparison-table thead th:nth-child(2),
+    .vs-membership-comparison-table tbody td:nth-child(2) {
+        width: 21%;
+    }
+
+    .vs-membership-comparison-table thead th:nth-child(4),
+    .vs-membership-comparison-table tbody td:nth-child(4) {
+        width: 19%;
+    }
+
+    .vs-membership-comparison-table thead th.vs-comparison-gold-column,
+    .vs-membership-comparison-table tbody td.vs-comparison-gold-column {
+        width: 33%;
+    }
+}
+
 
 
 
@@ -15658,6 +15686,10 @@ html[dir="rtl"] .vs-home-about-flower {
     .vs-header {
         position: fixed !important;
         top: 0 !important;
+    }
+
+    .vs-header + * {
+        margin-top: 72px !important;
     }
 }
 

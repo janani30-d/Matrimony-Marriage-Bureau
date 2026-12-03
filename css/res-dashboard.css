@@ -149,7 +149,7 @@ html[dir="rtl"] .vs-logout-modal-card {
 
     .vs-stat-icon {
         width: 48px;
-        height: 48px;
+        height: 56px;
     }
 
     .vs-dashboard-bottom-grid {
@@ -1866,7 +1866,11 @@ html[dir="rtl"] .vs-pagination-buttons {
 
     .vs-match-sort select {
         width: 100%;
-        height: 40px;
+        height: 56px !important;
+        min-height: 56px;
+        padding: 0 14px;
+        font-size: 14px;
+        box-sizing: border-box;
     }
 
     .vs-match-view-toggle button {
@@ -2918,6 +2922,44 @@ html[dir="rtl"] .vs-match-search button {
         min-width: 650px;
     }
 
+    .vs-payment-table {
+        width: 100%;
+        min-width: 0;
+        table-layout: fixed;
+    }
+
+    .vs-payment-table th,
+    .vs-payment-table td {
+        padding: 8px 4px;
+        font-size: 9px;
+    }
+
+    .vs-payment-table th:nth-child(2),
+    .vs-payment-table td:nth-child(2) { width: 17%; }
+
+    .vs-payment-table th:nth-child(1),
+    .vs-payment-table td:nth-child(1) { width: 19%; }
+
+    .vs-payment-table th:nth-child(3),
+    .vs-payment-table td:nth-child(3) { width: 10%; }
+
+    .vs-payment-table th:nth-child(4),
+    .vs-payment-table td:nth-child(4) { width: 15%; }
+
+    .vs-payment-table th:nth-child(5),
+    .vs-payment-table td:nth-child(5) { width: 9%; }
+
+    .vs-payment-table th:nth-child(6),
+    .vs-payment-table td:nth-child(6) { width: 14%; }
+
+    .vs-payment-table th:nth-child(7),
+    .vs-payment-table td:nth-child(7) { width: 14%; }
+
+    .vs-download-invoice {
+        gap: 3px;
+        font-size: 9px;
+    }
+
     .vs-premium-benefits-card {
         grid-template-columns: 1fr;
         padding: 17px;
@@ -3025,12 +3067,53 @@ html[dir="rtl"] .vs-payment-table {
 @media (min-width: 768px) and (max-width: 1024px) {
     .vs-payment-table th:last-child,
     .vs-payment-table td:last-child {
-        width: 105px;
+        width: 18%;
     }
 
     .vs-download-invoice {
         flex-shrink: 0;
         white-space: nowrap;
+    }
+}
+
+/* Keep all recommended match cards visible in one row on iPad Pro. */
+@media (min-width: 900px) and (max-width: 1024px) {
+    .vs-recommended-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .vs-recommended-grid .vs-match-card:nth-child(3) {
+        grid-column: auto;
+        justify-self: stretch;
+        width: auto;
+    }
+
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .vs-recommended-grid .vs-match-image {
+        height: auto;
+    }
+
+    .vs-recommended-grid .vs-match-image img {
+        width: 100%;
+        height: auto;
+        object-fit: initial;
+    }
+}
+
+/* Show the complete Browse Matches photos on tablet screens. */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .vs-match-grid:not(.list-view) .vs-match-image-wrap {
+        height: auto;
+    }
+
+    .vs-match-grid:not(.list-view) .vs-match-image {
+        width: 100%;
+        height: auto;
+        object-fit: initial;
+        object-position: center;
     }
 }
 

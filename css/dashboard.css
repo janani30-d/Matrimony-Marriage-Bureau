@@ -5697,13 +5697,15 @@ html[dir="rtl"] .vs-interest-modal-close {
 
 .vs-popular-badge {
     position: absolute;
-    right: 0;
+    left: 50%;
+    right: auto;
     top: -9px;
+    transform: translateX(-50%);
     z-index: 1;
     background: #26933C;
     color: #FFFFFF;
     padding: 5px 12px;
-    border-radius: 6px 6px 0 6px;
+    border-radius: 6px;
     font-size: 11px;
     font-weight: 600;
     box-shadow: 0 0 0 3px var(--vs-sub-card);
